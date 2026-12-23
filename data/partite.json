@@ -1,0 +1,172 @@
+{
+  "aggiornato": "2026-12-23T17:36:36+00:00",
+  "dati": [
+    {
+      "id": "5720456",
+      "data": "2026-12-20",
+      "ora": "14:30",
+      "casa": "Union Brescia",
+      "ospite": "Lumezzane",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-union-brescia/8ukosg#5720456",
+      "logo_casa": null,
+      "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5721220",
+      "data": "2026-12-20",
+      "ora": "17:30",
+      "casa": "Giugliano",
+      "ospite": "Cavese",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cavese-vs-giugliano/2ybrt4#5721220",
+      "logo_casa": "logos/giugliano.png",
+      "logo_ospite": "logos/pro-cavese.png"
+    },
+    {
+      "id": "5720461",
+      "data": "2026-12-20",
+      "ora": "17:30",
+      "casa": "Lecco",
+      "ospite": "Renate",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV",
+        "Sky Sport Mix"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/renate-vs-lecco/e5mrn#5720461",
+      "logo_casa": "logos/lecco.png",
+      "logo_ospite": "logos/renate.png"
+    },
+    {
+      "id": "5720837",
+      "data": "2026-12-20",
+      "ora": "17:30",
+      "casa": "Nuova Monterosi",
+      "ospite": "Ravenna",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Arena",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/ravenna-vs-nuova-monterosi/1s9n9o#5720837",
+      "logo_casa": "logos/nuova-monterosi.png",
+      "logo_ospite": "logos/ravenna.png"
+    },
+    {
+      "id": "5720464",
+      "data": "2026-12-20",
+      "ora": "17:30",
+      "casa": "Treviso",
+      "ospite": "Athletic Carpi",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/treviso-vs-athletic-carpi/3zgx87#5720464",
+      "logo_casa": "logos/treviso.png",
+      "logo_ospite": "logos/athletic-carpi.png"
+    },
+    {
+      "id": "5720846",
+      "data": "2027-01-02",
+      "ora": "14:30",
+      "casa": "Forlì",
+      "ospite": "Sambenedettese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/forli-vs-sambenedettese/j1j11#5720846",
+      "logo_casa": "logos/forli.png",
+      "logo_ospite": "logos/sambenedettese.png"
+    },
+    {
+      "id": "5720471",
+      "data": "2027-01-02",
+      "ora": "14:30",
+      "casa": "Novara",
+      "ospite": "Juventus II",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-juventus-ii/1jimgn#5720471",
+      "logo_casa": "logos/novara.png",
+      "logo_ospite": "logos/juventus-ii.png"
+    },
+    {
+      "id": "5720849",
+      "data": "2027-01-02",
+      "ora": "14:30",
+      "casa": "Pianese",
+      "ospite": "Campobasso",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/campobasso-vs-pianese/gkq8z#5720849",
+      "logo_casa": "logos/pianese.png",
+      "logo_ospite": "logos/campobasso.png"
+    },
+    {
+      "id": "5720853",
+      "data": "2027-01-02",
+      "ora": "14:30",
+      "casa": "Sassari Torres",
+      "ospite": "Livorno",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-sassari-torres/ur704#5720853",
+      "logo_casa": "logos/sassari-torres.png",
+      "logo_ospite": "logos/as-livorno-calcio.png"
+    },
+    {
+      "id": "5721234",
+      "data": "2027-01-02",
+      "ora": "14:30",
+      "casa": "Sorrento",
+      "ospite": "Salernitana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sorrento-vs-salernitana/rtxlv#5721234",
+      "logo_casa": "logos/sorrento.png",
+      "logo_ospite": "logos/salernitana.png"
+    }
+  ]
+}
