@@ -1,21 +1,23 @@
 """Scraper Serie C (livesoccertv): partite, classifiche dei 3 gironi, loghi.
 
-Uso:  python scraper.py               (scarica con browser headless)
+Uso:  python scraper.py               (scarica con richiesta HTTP)
       python scraper.py pagina.html   (analizza una pagina salvata a mano)
 """
 import json
+import os
 import re
 import sys
-import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
+import requests
 from bs4 import BeautifulSoup
 
 URL = "https://www.livesoccertv.com/it/competitions/italy/lega-pro-1/"
 ROMA = ZoneInfo("Europe/Rome")
+UA = "Mozilla/5.0 (compatible; MatchScheduleBot/1.0; personal use, few requests/day)"
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 LOGHI = ROOT / "logos"
@@ -75,7 +77,7 @@ def classifiche(soup):
     return gironi
 
 
-def partite(soup):
+def partite(soup, fuso=ROMA):
     risultato = []
     data = None
     for tr in soup.find_all("tr"):
@@ -106,13 +108,15 @@ def partite(soup):
             dt = datetime.fromtimestamp(int(ts["dv"]) / 1000, ROMA)
             giorno_partita, ora = dt.strftime("%Y-%m-%d"), dt.strftime("%H:%M")
         else:
-            # orario così come mostrato (il browser è impostato su Europe/Rome)
+            # orario così come mostrato, nel fuso della pagina -> convertito in ora italiana
             o = re.search(r"\b(\d{1,2}):(\d{2})\s*([ap]m)?", testo(tr), re.I)
             if o:
                 h = int(o.group(1))
                 if o.group(3):
                     h = h % 12 + (12 if o.group(3).lower() == "pm" else 0)
-                ora = f"{h:02d}:{o.group(2)}"
+                dt = datetime.strptime(data, "%Y-%m-%d").replace(
+                    hour=h, minute=int(o.group(2)), tzinfo=fuso).astimezone(ROMA)
+                giorno_partita, ora = dt.strftime("%Y-%m-%d"), dt.strftime("%H:%M")
 
         mid = re.search(r"#(\d+)", link["href"])
         canali = [testo(a) for a in tr.select('a[href*="/channels/"]') if testo(a)]
@@ -130,54 +134,41 @@ def partite(soup):
     return risultato
 
 
-def scarica_pagina():
-    from playwright.sync_api import sync_playwright
+def scarica(url):
+    """Richiesta HTTP semplice, dichiarata come bot (come merge_epg.py)."""
+    r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "it"}, timeout=30)
+    if r.status_code in (403, 429):
+        sys.exit(f"Il sito blocca la richiesta (HTTP {r.status_code}); i dati non sono stati toccati.")
+    return r
 
-    with sync_playwright() as pw:
-        browser = pw.chromium.launch()
-        ctx = browser.new_context(locale="it-IT", timezone_id="Europe/Rome")
-        page = ctx.new_page()
-        html = ""
-        for tentativo in range(3):
-            try:
-                page.goto(URL, wait_until="domcontentloaded", timeout=60000)
-                page.wait_for_selector('a[href*="/teams/italy/"]', state="attached", timeout=30000)
-                page.wait_for_timeout(3000)
-                html = page.content()
-                break
-            except Exception as e:
-                print(f"Tentativo {tentativo + 1} fallito: {e}")
-                html = page.content()
-                time.sleep(10)
-        browser.close()
-    return html
+
+def scarica_pagina():
+    r = scarica(URL)
+    if not r.ok:
+        sys.exit(f"Errore download: HTTP {r.status_code}; i dati non sono stati toccati.")
+    return r.text
 
 
 def scarica_loghi(squadre):
     """Scarica solo i loghi mancanti."""
-    from playwright.sync_api import sync_playwright
-
     LOGHI.mkdir(exist_ok=True)
-    with sync_playwright() as pw:
-        req = pw.request.new_context(extra_http_headers={"Referer": URL})
-        for s in squadre:
-            url = s["logo_url"]
-            esistente = next(LOGHI.glob(s["id"] + ".*"), None)
-            if esistente:
-                s["logo"] = f"logos/{esistente.name}"
-                continue
-            s["logo"] = None
-            if not url or "generic" in url:  # il sito non ha il logo
-                print(f"Logo non disponibile: {s['squadra']} (metti logos/{s['id']}.png)")
-                continue
-            r = req.get(url)
-            if r.ok and r.headers.get("content-type", "").startswith("image/"):
-                file = LOGHI / (s["id"] + Path(url).suffix)
-                file.write_bytes(r.body())
-                s["logo"] = f"logos/{file.name}"
-            else:
-                print(f"Errore logo {s['squadra']}: HTTP {r.status}")
-        req.dispose()
+    for s in squadre:
+        url = s["logo_url"]
+        esistente = next(LOGHI.glob(s["id"] + ".*"), None)
+        if esistente:
+            s["logo"] = f"logos/{esistente.name}"
+            continue
+        s["logo"] = None
+        if not url or "generic" in url:  # il sito non ha il logo
+            print(f"Logo non disponibile: {s['squadra']} (metti logos/{s['id']}.png)")
+            continue
+        r = requests.get(url, headers={"User-Agent": UA, "Referer": URL}, timeout=30)
+        if r.ok and r.headers.get("content-type", "").startswith("image/"):
+            file = LOGHI / (s["id"] + Path(url).suffix)
+            file.write_bytes(r.content)
+            s["logo"] = f"logos/{file.name}"
+        else:
+            print(f"Errore logo {s['squadra']}: HTTP {r.status_code}")
 
 
 def leggi(file, default):
@@ -204,7 +195,9 @@ def main():
     html = Path(sys.argv[1]).read_text(encoding="utf-8") if offline else scarica_pagina()
     soup = BeautifulSoup(html, "html.parser")
     gironi = classifiche(soup)
-    nuove = partite(soup)
+    # come in merge_epg.py; una pagina salvata dal tuo browser è già in ora italiana
+    fuso = ROMA if offline else ZoneInfo(os.environ.get("PAGE_TZ", "America/New_York"))
+    nuove = partite(soup, fuso)
 
     totale = sum(len(v) for v in gironi.values())
     if len(gironi) != 3 or totale < 54 or not nuove:
