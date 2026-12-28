@@ -8,7 +8,7 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
@@ -238,12 +238,18 @@ def unisci(vecchia, nuova):
 
 
 def aggiorna_archivio(archivio, partite_note, oggi):
-    """Le partite dei giorni passati entrano nell'archivio e ci restano."""
+    """Le partite entrano in archivio solo il giorno dopo la data, per dare tempo al risultato finale.
+    Quelle di ieri già in archivio continuano ad aggiornarsi; quelle di oggi o future non ci stanno."""
+    limite = (datetime.strptime(oggi, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
     for p in partite_note:
-        if p["data"] < oggi:
+        if p["data"] < limite:
+            if p.get("gol_casa") is None:
+                print(f"Attenzione, archiviata senza risultato: {p['casa']} - {p['ospite']} ({p['data']})")
             archivio[p["id"]] = unisci(archivio.get(p["id"], {}), p)
-        else:
-            archivio.pop(p["id"], None)  # rinviata: tornerà in archivio dopo la nuova data
+        elif p["data"] == limite and p["id"] in archivio:
+            archivio[p["id"]] = unisci(archivio[p["id"]], p)  # già archiviata: aggiorna il risultato
+        elif p["data"] >= oggi:
+            archivio.pop(p["id"], None)  # oggi o rinviata a una data futura: non sta in archivio
     return archivio
 
 
@@ -347,3 +353,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
