@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T14:19:03+00:00",
+  "aggiornato": "2026-12-28T14:21:01+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -18,6 +18,24 @@
       "url": "https://www.livesoccertv.com/it/match/cittadella-vs-trento/1fkd4t#5720423",
       "logo_casa": "logos/trento.png",
       "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5721177",
+      "data": "2026-11-20",
+      "ora": "20:30",
+      "casa": "Casertana",
+      "ospite": "Salernitana",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-salernitana/vq1ms#5721177",
+      "logo_casa": "logos/casertana.png",
+      "logo_ospite": "logos/salernitana.png"
     },
     {
       "id": "5720424",
@@ -52,6 +70,40 @@
       "url": "https://www.livesoccertv.com/it/match/latina-vs-vado/vz5cw#5720804",
       "logo_casa": "logos/vado.png",
       "logo_ospite": "logos/latina.png"
+    },
+    {
+      "id": "5720799",
+      "data": "2026-11-21",
+      "ora": "14:30",
+      "casa": "Ostia Mare Lidocalcio",
+      "ospite": "Atalanta II",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/ostia-mare-lidocalcio-vs-atalanta-ii/618qsj#5720799",
+      "logo_casa": "logos/ostia-mare-lidocalcio.jpg",
+      "logo_ospite": "logos/atalanta-ii.png"
+    },
+    {
+      "id": "5721181",
+      "data": "2026-11-21",
+      "ora": "14:30",
+      "casa": "Monopoli",
+      "ospite": "Cavese",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/monopoli-vs-cavese/1m72yw#5721181",
+      "logo_casa": "logos/monospolis.png",
+      "logo_ospite": "logos/pro-cavese.png"
     },
     {
       "id": "5720419",
@@ -103,6 +155,23 @@
       "url": "https://www.livesoccertv.com/it/match/pescara-vs-pineto/1dk0kv#5720801",
       "logo_casa": "logos/pineto.jpg",
       "logo_ospite": "logos/pescara.png"
+    },
+    {
+      "id": "5720795",
+      "data": "2026-11-21",
+      "ora": "17:30",
+      "casa": "Campobasso",
+      "ospite": "Vis Pesaro",
+      "gol_casa": 3,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/campobasso-vs-vis-pesaro/gnm0q#5720795",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/vis-pesaro.png"
     },
     {
       "id": "5720416",
@@ -208,6 +277,23 @@
       "logo_ospite": "logos/gubbio.png"
     },
     {
+      "id": "5721178",
+      "data": "2026-11-22",
+      "ora": "15:00",
+      "casa": "Catania",
+      "ospite": "Bari 1908",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-catania/1wfmr#5721178",
+      "logo_casa": "logos/catania.png",
+      "logo_ospite": "logos/as-bari.png"
+    },
+    {
       "id": "5720417",
       "data": "2026-11-22",
       "ora": "17:30",
@@ -277,6 +363,23 @@
       "logo_ospite": "logos/perugia.png"
     },
     {
+      "id": "5721182",
+      "data": "2026-11-22",
+      "ora": "17:30",
+      "casa": "Picerno",
+      "ospite": "Giugliano",
+      "gol_casa": 4,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/picerno-vs-giugliano/45glsi#5721182",
+      "logo_casa": "logos/picerno.jpg",
+      "logo_ospite": "logos/giugliano.png"
+    },
+    {
       "id": "5720797",
       "data": "2026-11-23",
       "ora": "20:30",
@@ -314,6 +417,24 @@
       "logo_ospite": "logos/lumezzane.png"
     },
     {
+      "id": "5833359",
+      "data": "2026-11-25",
+      "ora": "14:30",
+      "casa": "Audace Cerignola",
+      "ospite": "Inter II",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Uno",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/audace-cerignola-vs-inter-ii/e1b79f#5833359",
+      "logo_casa": "logos/audace-cerignola.jpg",
+      "logo_ospite": null
+    },
+    {
       "id": "5833358",
       "data": "2026-11-25",
       "ora": "18:00",
@@ -330,6 +451,24 @@
       "url": "https://www.livesoccertv.com/it/match/pineto-vs-atalanta-ii/7tm226#5833358",
       "logo_casa": "logos/atalanta-ii.png",
       "logo_ospite": "logos/pineto.jpg"
+    },
+    {
+      "id": "5721190",
+      "data": "2026-11-27",
+      "ora": "20:30",
+      "casa": "Foggia",
+      "ospite": "Casertana",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Uno",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/foggia-vs-casertana/glouj#5721190",
+      "logo_casa": "logos/foggia.png",
+      "logo_ospite": "logos/casertana.png"
     },
     {
       "id": "5720427",
@@ -470,6 +609,24 @@
       "logo_ospite": "logos/desenzano-calvina.png"
     },
     {
+      "id": "5721193",
+      "data": "2026-11-28",
+      "ora": "17:30",
+      "casa": "Salernitana",
+      "ospite": "Monopoli",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/salernitana-vs-monopoli/1g9gq1#5721193",
+      "logo_casa": "logos/salernitana.png",
+      "logo_ospite": "logos/monospolis.png"
+    },
+    {
       "id": "5720426",
       "data": "2026-11-29",
       "ora": "12:30",
@@ -503,6 +660,24 @@
       "url": "https://www.livesoccertv.com/it/match/spezia-vs-pineto/1ngcqm#5720813",
       "logo_casa": "logos/spezia.png",
       "logo_ospite": "logos/pineto.jpg"
+    },
+    {
+      "id": "5721186",
+      "data": "2026-11-29",
+      "ora": "12:30",
+      "casa": "Barletta",
+      "ospite": "Inter II",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 258",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/barletta-vs-inter-ii/8uxb96#5721186",
+      "logo_casa": "logos/barletta.png",
+      "logo_ospite": null
     },
     {
       "id": "5720428",
@@ -573,6 +748,41 @@
       "logo_ospite": "logos/as-livorno-calcio.png"
     },
     {
+      "id": "5721192",
+      "data": "2026-11-29",
+      "ora": "14:30",
+      "casa": "Potenza Calcio",
+      "ospite": "Audace Cerignola",
+      "gol_casa": 3,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/potenza-calcio-vs-audace-cerignola/44u220#5721192",
+      "logo_casa": "logos/rossoblu-potenza.jpg",
+      "logo_ospite": "logos/audace-cerignola.jpg"
+    },
+    {
+      "id": "5721187",
+      "data": "2026-11-29",
+      "ora": "14:30",
+      "casa": "Casarano",
+      "ospite": "Catania",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-casarano/8g4yt#5721187",
+      "logo_casa": "logos/virtus-casarano.png",
+      "logo_ospite": "logos/catania.png"
+    },
+    {
       "id": "5720425",
       "data": "2026-11-29",
       "ora": "17:30",
@@ -622,6 +832,57 @@
       "url": "https://www.livesoccertv.com/it/match/forli-vs-atalanta-ii/4rxhes#5720805",
       "logo_casa": "logos/atalanta-ii.png",
       "logo_ospite": "logos/forli.png"
+    },
+    {
+      "id": "5720814",
+      "data": "2026-11-29",
+      "ora": "17:30",
+      "casa": "Vis Pesaro",
+      "ospite": "Sambenedettese",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sambenedettese-vs-vis-pesaro/j8x3e#5720814",
+      "logo_casa": "logos/vis-pesaro.png",
+      "logo_ospite": "logos/sambenedettese.png"
+    },
+    {
+      "id": "5721185",
+      "data": "2026-11-29",
+      "ora": "17:30",
+      "casa": "Bari 1908",
+      "ospite": "Savoia",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-savoia/kacqb#5721185",
+      "logo_casa": "logos/as-bari.png",
+      "logo_ospite": "logos/savoia.png"
+    },
+    {
+      "id": "5721189",
+      "data": "2026-11-29",
+      "ora": "17:30",
+      "casa": "Crotone",
+      "ospite": "Picerno",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/crotone-vs-picerno/1agz2c#5721189",
+      "logo_casa": "logos/fc-crotone.png",
+      "logo_ospite": "logos/picerno.jpg"
     },
     {
       "id": "5720808",
@@ -695,6 +956,24 @@
       "url": "https://www.livesoccertv.com/it/match/livorno-vs-vis-pesaro/8b8x8#5720818",
       "logo_casa": "logos/as-livorno-calcio.png",
       "logo_ospite": "logos/vis-pesaro.png"
+    },
+    {
+      "id": "5721196",
+      "data": "2026-12-04",
+      "ora": "20:30",
+      "casa": "Audace Cerignola",
+      "ospite": "Sorrento",
+      "gol_casa": 3,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Arena",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sorrento-vs-audace-cerignola/1xngk4#5721196",
+      "logo_casa": "logos/audace-cerignola.jpg",
+      "logo_ospite": "logos/sorrento.png"
     },
     {
       "id": "5720438",
@@ -782,6 +1061,24 @@
       "logo_ospite": "logos/gubbio.png"
     },
     {
+      "id": "5721200",
+      "data": "2026-12-05",
+      "ora": "14:30",
+      "casa": "Inter II",
+      "ospite": "Bari 1908",
+      "gol_casa": 4,
+      "gol_ospite": 4,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-inter-ii/7q61nr#5721200",
+      "logo_casa": null,
+      "logo_ospite": "logos/as-bari.png"
+    },
+    {
       "id": "5720816",
       "data": "2026-12-05",
       "ora": "17:30",
@@ -815,6 +1112,24 @@
       "url": "https://www.livesoccertv.com/it/match/latina-vs-perugia/e3kct#5720820",
       "logo_casa": "logos/perugia.png",
       "logo_ospite": "logos/latina.png"
+    },
+    {
+      "id": "5721197",
+      "data": "2026-12-05",
+      "ora": "17:30",
+      "casa": "Casertana",
+      "ospite": "Potenza Calcio",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-potenza-calcio/1qt1e1#5721197",
+      "logo_casa": "logos/casertana.png",
+      "logo_ospite": "logos/rossoblu-potenza.jpg"
     },
     {
       "id": "5720444",
@@ -851,6 +1166,24 @@
       "url": "https://www.livesoccertv.com/it/match/reggiana-vs-pianese/gdjy8#5720821",
       "logo_casa": "logos/pianese.png",
       "logo_ospite": "logos/reggiana.png"
+    },
+    {
+      "id": "5721198",
+      "data": "2026-12-06",
+      "ora": "12:30",
+      "casa": "Catania",
+      "ospite": "Cavese",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 257",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-cavese/kby35#5721198",
+      "logo_casa": "logos/catania.png",
+      "logo_ospite": "logos/pro-cavese.png"
     },
     {
       "id": "5720436",
@@ -920,6 +1253,23 @@
       "url": "https://www.livesoccertv.com/it/match/novara-vs-giana-erminio/otd4i#5720440",
       "logo_casa": "logos/giana-erminio.png",
       "logo_ospite": "logos/novara.png"
+    },
+    {
+      "id": "5721202",
+      "data": "2026-12-06",
+      "ora": "14:30",
+      "casa": "Picerno",
+      "ospite": "Foggia",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/foggia-vs-picerno/1lnfc3#5721202",
+      "logo_casa": "logos/picerno.jpg",
+      "logo_ospite": "logos/foggia.png"
     },
     {
       "id": "5720441",
@@ -1007,6 +1357,25 @@
       "logo_ospite": "logos/pineto.jpg"
     },
     {
+      "id": "5721201",
+      "data": "2026-12-07",
+      "ora": "20:45",
+      "casa": "Monopoli",
+      "ospite": "Giugliano",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "RAI Sport 1",
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "RaiPlay",
+        "Sky Sport Uno"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/monopoli-vs-giugliano/2y6ib0#5721201",
+      "logo_casa": "logos/monospolis.png",
+      "logo_ospite": "logos/giugliano.png"
+    },
+    {
       "id": "5832448",
       "data": "2026-12-08",
       "ora": "15:00",
@@ -1059,6 +1428,24 @@
       "url": "https://www.livesoccertv.com/it/match/team-altamura-vs-desenzano-calvina/55rsmm#5832451",
       "logo_casa": "logos/team-altamura.jpg",
       "logo_ospite": "logos/desenzano-calvina.png"
+    },
+    {
+      "id": "5721213",
+      "data": "2026-12-11",
+      "ora": "20:30",
+      "casa": "Salernitana",
+      "ospite": "Audace Cerignola",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Uno",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/salernitana-vs-audace-cerignola/2q5i8v#5721213",
+      "logo_casa": "logos/salernitana.png",
+      "logo_ospite": "logos/audace-cerignola.jpg"
     },
     {
       "id": "5720450",
@@ -1127,6 +1514,41 @@
       "url": "https://www.livesoccertv.com/it/match/perugia-vs-forli/gfxuv#5720826",
       "logo_casa": "logos/forli.png",
       "logo_ospite": "logos/perugia.png"
+    },
+    {
+      "id": "5721211",
+      "data": "2026-12-12",
+      "ora": "14:30",
+      "casa": "Picerno",
+      "ospite": "Casertana",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-picerno/1r4vuk#5721211",
+      "logo_casa": "logos/picerno.jpg",
+      "logo_ospite": "logos/casertana.png"
+    },
+    {
+      "id": "5721208",
+      "data": "2026-12-12",
+      "ora": "14:30",
+      "casa": "Cavese",
+      "ospite": "Inter II",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cavese-vs-inter-ii/awdgpv#5721208",
+      "logo_casa": "logos/pro-cavese.png",
+      "logo_ospite": null
     },
     {
       "id": "5720452",
@@ -1302,6 +1724,40 @@
       "logo_ospite": "logos/desenzano-calvina.png"
     },
     {
+      "id": "5720827",
+      "data": "2026-12-13",
+      "ora": "14:30",
+      "casa": "Gubbio",
+      "ospite": "Sambenedettese",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/gubbio-vs-sambenedettese/cxf85#5720827",
+      "logo_casa": "logos/gubbio.png",
+      "logo_ospite": "logos/sambenedettese.png"
+    },
+    {
+      "id": "5721212",
+      "data": "2026-12-13",
+      "ora": "14:30",
+      "casa": "Potenza Calcio",
+      "ospite": "Giugliano",
+      "gol_casa": 5,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/potenza-calcio-vs-giugliano/44ydd9#5721212",
+      "logo_casa": "logos/rossoblu-potenza.jpg",
+      "logo_ospite": "logos/giugliano.png"
+    },
+    {
       "id": "5720833",
       "data": "2026-12-13",
       "ora": "17:30",
@@ -1370,6 +1826,41 @@
       "logo_ospite": "logos/vado.png"
     },
     {
+      "id": "5721205",
+      "data": "2026-12-13",
+      "ora": "17:30",
+      "casa": "Bari 1908",
+      "ospite": "Monopoli",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Uno",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-monopoli/k8l2i#5721205",
+      "logo_casa": "logos/as-bari.png",
+      "logo_ospite": "logos/monospolis.png"
+    },
+    {
+      "id": "5721214",
+      "data": "2026-12-13",
+      "ora": "17:30",
+      "casa": "Savoia",
+      "ospite": "Catania",
+      "gol_casa": 3,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-savoia/kbeyk#5721214",
+      "logo_casa": "logos/savoia.png",
+      "logo_ospite": "logos/catania.png"
+    },
+    {
       "id": "5720828",
       "data": "2026-12-14",
       "ora": "20:45",
@@ -1404,6 +1895,40 @@
       "url": "https://www.livesoccertv.com/it/match/grosseto-vs-forli/amzzk#5720836",
       "logo_casa": "logos/us-grosseto.png",
       "logo_ospite": "logos/forli.png"
+    },
+    {
+      "id": "5720842",
+      "data": "2026-12-18",
+      "ora": "20:30",
+      "casa": "Sambenedettese",
+      "ospite": "Ostia Mare Lidocalcio",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sambenedettese-vs-ostia-mare-lidocalcio/zw1mv#5720842",
+      "logo_casa": "logos/sambenedettese.png",
+      "logo_ospite": "logos/ostia-mare-lidocalcio.jpg"
+    },
+    {
+      "id": "5721222",
+      "data": "2026-12-18",
+      "ora": "20:30",
+      "casa": "Monopoli",
+      "ospite": "Picerno",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/monopoli-vs-picerno/2j2ade#5721222",
+      "logo_casa": "logos/monospolis.png",
+      "logo_ospite": "logos/picerno.jpg"
     },
     {
       "id": "5720463",
@@ -1472,6 +1997,24 @@
       "url": "https://www.livesoccertv.com/it/match/vis-pesaro-vs-sassari-torres/1dqccs#5720843",
       "logo_casa": "logos/sassari-torres.png",
       "logo_ospite": "logos/vis-pesaro.png"
+    },
+    {
+      "id": "5721224",
+      "data": "2026-12-19",
+      "ora": "14:30",
+      "casa": "Sorrento",
+      "ospite": "Potenza Calcio",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sorrento-vs-potenza-calcio/1la0ws#5721224",
+      "logo_casa": "logos/sorrento.png",
+      "logo_ospite": "logos/rossoblu-potenza.jpg"
     },
     {
       "id": "5720840",
@@ -1543,6 +2086,40 @@
       "logo_ospite": "logos/gubbio.png"
     },
     {
+      "id": "5721216",
+      "data": "2026-12-19",
+      "ora": "17:30",
+      "casa": "Audace Cerignola",
+      "ospite": "Bari 1908",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-audace-cerignola/1fi4h0#5721216",
+      "logo_casa": "logos/audace-cerignola.jpg",
+      "logo_ospite": "logos/as-bari.png"
+    },
+    {
+      "id": "5721217",
+      "data": "2026-12-19",
+      "ora": "17:30",
+      "casa": "Casertana",
+      "ospite": "Crotone",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/crotone-vs-casertana/avrgs#5721217",
+      "logo_casa": "logos/casertana.png",
+      "logo_ospite": "logos/fc-crotone.png"
+    },
+    {
       "id": "5720457",
       "data": "2026-12-20",
       "ora": "12:30",
@@ -1577,6 +2154,24 @@
       "url": "https://www.livesoccertv.com/it/match/pergolettese-vs-dolomiti-bellunesi/465qys#5720458",
       "logo_casa": "logos/dolomiti-bellunesi.png",
       "logo_ospite": "logos/pizzighettone.png"
+    },
+    {
+      "id": "5721221",
+      "data": "2026-12-20",
+      "ora": "12:30",
+      "casa": "Inter II",
+      "ospite": "Casarano",
+      "gol_casa": 4,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 257",
+        "SKY Go Italia",
+        "Sky Sport Uno",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casarano-vs-inter-ii/97gj8v#5721221",
+      "logo_casa": null,
+      "logo_ospite": "logos/virtus-casarano.png"
     },
     {
       "id": "5720456",
@@ -1662,6 +2257,24 @@
       "url": "https://www.livesoccertv.com/it/match/perugia-vs-atalanta-ii/4kh0ho#5720839",
       "logo_casa": "logos/perugia.png",
       "logo_ospite": "logos/atalanta-ii.png"
+    },
+    {
+      "id": "5721218",
+      "data": "2026-12-20",
+      "ora": "14:30",
+      "casa": "Catania",
+      "ospite": "Foggia",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Uno",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-foggia/6ifzw#5721218",
+      "logo_casa": "logos/catania.png",
+      "logo_ospite": "logos/foggia.png"
     },
     {
       "id": "5721220",
@@ -1846,6 +2459,54 @@
       "logo_ospite": "logos/latina.png"
     },
     {
+      "id": "5721231",
+      "data": "2027-01-02",
+      "ora": "17:30",
+      "casa": "Monopoli",
+      "ospite": "Team Altamura",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/monopoli-vs-team-altamura/2y4hg8#5721231",
+      "logo_casa": "logos/monospolis.png",
+      "logo_ospite": "logos/team-altamura.jpg"
+    },
+    {
+      "id": "5721228",
+      "data": "2027-01-02",
+      "ora": "17:30",
+      "casa": "Cosenza",
+      "ospite": "Audace Cerignola",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cosenza-vs-audace-cerignola/23wls4#5721228",
+      "logo_casa": "logos/cosenza.png",
+      "logo_ospite": "logos/audace-cerignola.jpg"
+    },
+    {
+      "id": "5721232",
+      "data": "2027-01-02",
+      "ora": "17:30",
+      "casa": "Savoia",
+      "ospite": "Picerno",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/savoia-vs-picerno/2j61cz#5721232",
+      "logo_casa": "logos/savoia.png",
+      "logo_ospite": "logos/picerno.jpg"
+    },
+    {
       "id": "5720470",
       "data": "2027-01-03",
       "ora": "12:30",
@@ -1860,6 +2521,22 @@
       "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-ospitaletto/7fhvtr#5720470",
       "logo_casa": "logos/lumezzane.png",
       "logo_ospite": "logos/ospitaletto.png"
+    },
+    {
+      "id": "5721227",
+      "data": "2027-01-03",
+      "ora": "12:30",
+      "casa": "Cavese",
+      "ospite": "Bari 1908",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-cavese/kavue#5721227",
+      "logo_casa": "logos/pro-cavese.png",
+      "logo_ospite": "logos/as-bari.png"
     },
     {
       "id": "5720466",
@@ -1940,6 +2617,22 @@
       "url": "https://www.livesoccertv.com/it/match/vado-vs-atalanta-ii/60t4aj#5720845",
       "logo_casa": "logos/atalanta-ii.png",
       "logo_ospite": "logos/vado.png"
+    },
+    {
+      "id": "5721230",
+      "data": "2027-01-03",
+      "ora": "14:30",
+      "casa": "Inter II",
+      "ospite": "Catania",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-inter-ii/7q9z6u#5721230",
+      "logo_casa": null,
+      "logo_ospite": "logos/catania.png"
     },
     {
       "id": "5720467",
@@ -2070,6 +2763,38 @@
       "logo_ospite": "logos/perugia.png"
     },
     {
+      "id": "5721226",
+      "data": "2027-01-04",
+      "ora": "20:30",
+      "casa": "Casarano",
+      "ospite": "Potenza Calcio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casarano-vs-potenza-calcio/1qtz0j#5721226",
+      "logo_casa": "logos/virtus-casarano.png",
+      "logo_ospite": "logos/rossoblu-potenza.jpg"
+    },
+    {
+      "id": "5721225",
+      "data": "2027-01-04",
+      "ora": "20:30",
+      "casa": "Barletta",
+      "ospite": "Casertana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/barletta-vs-casertana/gnrth#5721225",
+      "logo_casa": "logos/barletta.png",
+      "logo_ospite": "logos/casertana.png"
+    },
+    {
       "id": "5720477",
       "data": "2027-01-09",
       "ora": "14:30",
@@ -2132,6 +2857,38 @@
       "url": "https://www.livesoccertv.com/it/match/novara-vs-folgore-caratese/b5xk9#5720478",
       "logo_casa": "logos/caratese.png",
       "logo_ospite": "logos/novara.png"
+    },
+    {
+      "id": "5721243",
+      "data": "2027-01-09",
+      "ora": "14:30",
+      "casa": "Potenza Calcio",
+      "ospite": "Cosenza",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cosenza-vs-potenza-calcio/1qyn8s#5721243",
+      "logo_casa": "logos/rossoblu-potenza.jpg",
+      "logo_ospite": "logos/cosenza.png"
+    },
+    {
+      "id": "5721235",
+      "data": "2027-01-09",
+      "ora": "14:30",
+      "casa": "Team Altamura",
+      "ospite": "Inter II",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/team-altamura-vs-inter-ii/e1eqfd#5721235",
+      "logo_casa": "logos/team-altamura.jpg",
+      "logo_ospite": null
     },
     {
       "id": "5720481",
@@ -2246,6 +3003,22 @@
       "logo_ospite": "logos/sassari-torres.png"
     },
     {
+      "id": "5721239",
+      "data": "2027-01-10",
+      "ora": "12:30",
+      "casa": "Catania",
+      "ospite": "Monopoli",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-monopoli/k9n93#5721239",
+      "logo_casa": "logos/catania.png",
+      "logo_ospite": "logos/monospolis.png"
+    },
+    {
       "id": "5720858",
       "data": "2027-01-10",
       "ora": "14:30",
@@ -2308,6 +3081,38 @@
       "url": "https://www.livesoccertv.com/it/match/perugia-vs-vis-pesaro/gmt69#5720860",
       "logo_casa": "logos/perugia.png",
       "logo_ospite": "logos/vis-pesaro.png"
+    },
+    {
+      "id": "5721242",
+      "data": "2027-01-10",
+      "ora": "14:30",
+      "casa": "Picerno",
+      "ospite": "Scafatese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/picerno-vs-scafatese/bdi1qf#5721242",
+      "logo_casa": "logos/picerno.jpg",
+      "logo_ospite": "logos/scafatese.png"
+    },
+    {
+      "id": "5721237",
+      "data": "2027-01-10",
+      "ora": "17:00",
+      "casa": "Bari 1908",
+      "ospite": "Barletta",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-barletta/6j5a9#5721237",
+      "logo_casa": "logos/as-bari.png",
+      "logo_ospite": "logos/barletta.png"
     },
     {
       "id": "5720476",
@@ -2374,6 +3179,22 @@
       "logo_ospite": "logos/gubbio.png"
     },
     {
+      "id": "5721238",
+      "data": "2027-01-10",
+      "ora": "17:30",
+      "casa": "Casertana",
+      "ospite": "Savoia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-savoia/10d1ms#5721238",
+      "logo_casa": "logos/casertana.png",
+      "logo_ospite": "logos/savoia.png"
+    },
+    {
       "id": "5720856",
       "data": "2027-01-11",
       "ora": "20:30",
@@ -2388,6 +3209,22 @@
       "url": "https://www.livesoccertv.com/it/match/grosseto-vs-ostia-mare-lidocalcio/nwer5#5720856",
       "logo_casa": "logos/us-grosseto.png",
       "logo_ospite": "logos/ostia-mare-lidocalcio.jpg"
+    },
+    {
+      "id": "5721236",
+      "data": "2027-01-11",
+      "ora": "20:30",
+      "casa": "Audace Cerignola",
+      "ospite": "Cavese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cavese-vs-audace-cerignola/2y84ld#5721236",
+      "logo_casa": "logos/audace-cerignola.jpg",
+      "logo_ospite": "logos/pro-cavese.png"
     },
     {
       "id": "5851544",
@@ -2430,6 +3267,22 @@
       "url": "https://www.livesoccertv.com/it/match/reggiana-vs-vado/vvdj1#5720874",
       "logo_casa": "logos/vado.png",
       "logo_ospite": "logos/reggiana.png"
+    },
+    {
+      "id": "5721253",
+      "data": "2027-01-15",
+      "ora": "20:30",
+      "casa": "Scafatese",
+      "ospite": "Casertana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-scafatese/7rhve7#5721253",
+      "logo_casa": "logos/scafatese.png",
+      "logo_ospite": "logos/casertana.png"
     },
     {
       "id": "5720485",
@@ -2494,6 +3347,38 @@
       "url": "https://www.livesoccertv.com/it/match/livorno-vs-atalanta-ii/3r8o51#5720865",
       "logo_casa": "logos/atalanta-ii.png",
       "logo_ospite": "logos/as-livorno-calcio.png"
+    },
+    {
+      "id": "5720868",
+      "data": "2027-01-16",
+      "ora": "14:30",
+      "casa": "Ostia Mare Lidocalcio",
+      "ospite": "Vis Pesaro",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/vis-pesaro-vs-ostia-mare-lidocalcio/zwzj1#5720868",
+      "logo_casa": "logos/ostia-mare-lidocalcio.jpg",
+      "logo_ospite": "logos/vis-pesaro.png"
+    },
+    {
+      "id": "5721247",
+      "data": "2027-01-16",
+      "ora": "14:30",
+      "casa": "Casarano",
+      "ospite": "Bari 1908",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-casarano/8fgbk#5721247",
+      "logo_casa": "logos/virtus-casarano.png",
+      "logo_ospite": "logos/as-bari.png"
     },
     {
       "id": "5720494",
@@ -2590,6 +3475,22 @@
       "url": "https://www.livesoccertv.com/it/match/giana-erminio-vs-dolomiti-bellunesi/5ctxbw#5720488",
       "logo_casa": "logos/dolomiti-bellunesi.png",
       "logo_ospite": "logos/giana-erminio.png"
+    },
+    {
+      "id": "5721250",
+      "data": "2027-01-17",
+      "ora": "12:30",
+      "casa": "Inter II",
+      "ospite": "Picerno",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/picerno-vs-inter-ii/d3v139#5721250",
+      "logo_casa": null,
+      "logo_ospite": "logos/picerno.jpg"
     },
     {
       "id": "5720491",
@@ -2720,6 +3621,54 @@
       "logo_ospite": "logos/uc-albinoleffe.png"
     },
     {
+      "id": "5721245",
+      "data": "2027-01-17",
+      "ora": "17:30",
+      "casa": "Audace Cerignola",
+      "ospite": "Foggia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/foggia-vs-audace-cerignola/1xpr6x#5721245",
+      "logo_casa": "logos/audace-cerignola.jpg",
+      "logo_ospite": "logos/foggia.png"
+    },
+    {
+      "id": "5721249",
+      "data": "2027-01-17",
+      "ora": "17:30",
+      "casa": "Cosenza",
+      "ospite": "Catania",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-cosenza/8hupq#5721249",
+      "logo_casa": "logos/cosenza.png",
+      "logo_ospite": "logos/catania.png"
+    },
+    {
+      "id": "5858502",
+      "data": "2027-01-18",
+      "ora": "20:45",
+      "casa": "Monopoli",
+      "ospite": "Potenza Calcio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/monopoli-vs-potenza-calcio/2io239#5858502",
+      "logo_casa": "logos/monospolis.png",
+      "logo_ospite": "logos/rossoblu-potenza.jpg"
+    },
+    {
       "id": "5720883",
       "data": "2027-01-22",
       "ora": "20:30",
@@ -2800,6 +3749,22 @@
       "logo_ospite": "logos/vado.png"
     },
     {
+      "id": "5721263",
+      "data": "2027-01-23",
+      "ora": "14:30",
+      "casa": "Potenza Calcio",
+      "ospite": "Salernitana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/salernitana-vs-potenza-calcio/2bcnq1#5721263",
+      "logo_casa": "logos/rossoblu-potenza.jpg",
+      "logo_ospite": "logos/salernitana.png"
+    },
+    {
       "id": "5720503",
       "data": "2027-01-23",
       "ora": "17:30",
@@ -2864,6 +3829,38 @@
       "logo_ospite": "logos/gubbio.png"
     },
     {
+      "id": "5721255",
+      "data": "2027-01-23",
+      "ora": "17:30",
+      "casa": "Bari 1908",
+      "ospite": "Team Altamura",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-team-altamura/1fj92q#5721255",
+      "logo_casa": "logos/as-bari.png",
+      "logo_ospite": "logos/team-altamura.jpg"
+    },
+    {
+      "id": "5721261",
+      "data": "2027-01-23",
+      "ora": "17:30",
+      "casa": "Giugliano",
+      "ospite": "Audace Cerignola",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/audace-cerignola-vs-giugliano/4ojbs6#5721261",
+      "logo_casa": "logos/giugliano.png",
+      "logo_ospite": "logos/audace-cerignola.jpg"
+    },
+    {
       "id": "5720882",
       "data": "2027-01-24",
       "ora": "12:30",
@@ -2878,6 +3875,38 @@
       "url": "https://www.livesoccertv.com/it/match/reggiana-vs-nuova-monterosi/1ncf1z#5720882",
       "logo_casa": "logos/reggiana.png",
       "logo_ospite": "logos/nuova-monterosi.png"
+    },
+    {
+      "id": "5721264",
+      "data": "2027-01-24",
+      "ora": "12:30",
+      "casa": "Scafatese",
+      "ospite": "Catania",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-scafatese/6eweuc#5721264",
+      "logo_casa": "logos/scafatese.png",
+      "logo_ospite": "logos/catania.png"
+    },
+    {
+      "id": "5721262",
+      "data": "2027-01-24",
+      "ora": "12:30",
+      "casa": "Picerno",
+      "ospite": "Sorrento",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sorrento-vs-picerno/1llc6z#5721262",
+      "logo_casa": "logos/picerno.jpg",
+      "logo_ospite": "logos/sorrento.png"
     },
     {
       "id": "5720501",
@@ -2960,6 +3989,22 @@
       "logo_ospite": "logos/sassari-torres.png"
     },
     {
+      "id": "5721257",
+      "data": "2027-01-24",
+      "ora": "14:30",
+      "casa": "Casertana",
+      "ospite": "Inter II",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-inter-ii/97ee0d#5721257",
+      "logo_casa": "logos/casertana.png",
+      "logo_ospite": null
+    },
+    {
       "id": "5720500",
       "data": "2027-01-24",
       "ora": "17:30",
@@ -3022,6 +4067,22 @@
       "url": "https://www.livesoccertv.com/it/match/grosseto-vs-pianese/aq7jz#5720876",
       "logo_casa": "logos/us-grosseto.png",
       "logo_ospite": "logos/pianese.png"
+    },
+    {
+      "id": "5721260",
+      "data": "2027-01-24",
+      "ora": "17:30",
+      "casa": "Foggia",
+      "ospite": "Monopoli",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/foggia-vs-monopoli/w61nr#5721260",
+      "logo_casa": "logos/foggia.png",
+      "logo_ospite": "logos/monospolis.png"
     },
     {
       "id": "5861365",
@@ -3358,6 +4419,102 @@
       "url": "https://www.livesoccertv.com/it/match/livorno-vs-vado/jzy8s#5720894",
       "logo_casa": "logos/vado.png",
       "logo_ospite": "logos/as-livorno-calcio.png"
+    },
+    {
+      "id": "5721270",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Monopoli",
+      "ospite": "Scafatese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/monopoli-vs-scafatese/9bfxvr#5721270",
+      "logo_casa": "logos/monospolis.png",
+      "logo_ospite": "logos/scafatese.png"
+    },
+    {
+      "id": "5721271",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Potenza Calcio",
+      "ospite": "Bari 1908",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-potenza-calcio/14y54r#5721271",
+      "logo_casa": "logos/rossoblu-potenza.jpg",
+      "logo_ospite": "logos/as-bari.png"
+    },
+    {
+      "id": "5721266",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Audace Cerignola",
+      "ospite": "Casarano",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casarano-vs-audace-cerignola/23rh24#5721266",
+      "logo_casa": "logos/audace-cerignola.jpg",
+      "logo_ospite": "logos/virtus-casarano.png"
+    },
+    {
+      "id": "5721267",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Catania",
+      "ospite": "Picerno",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-picerno/15982b#5721267",
+      "logo_casa": "logos/catania.png",
+      "logo_ospite": "logos/picerno.jpg"
+    },
+    {
+      "id": "5721265",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Team Altamura",
+      "ospite": "Casertana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-team-altamura/23rtdd#5721265",
+      "logo_casa": "logos/team-altamura.jpg",
+      "logo_ospite": "logos/casertana.png"
+    },
+    {
+      "id": "5721269",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Inter II",
+      "ospite": "Crotone",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/crotone-vs-inter-ii/83korf#5721269",
+      "logo_casa": null,
+      "logo_ospite": "logos/fc-crotone.png"
     }
   ]
 }
