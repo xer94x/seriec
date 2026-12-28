@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-23T17:36:36+00:00",
+  "aggiornato": "2026-12-28T16:01:41+00:00",
   "dati": {
     "A": [
       {
@@ -16,7 +16,7 @@
         "pt": 42,
         "forma": "VPVPV",
         "logo_url": "https://cdn.livesoccertv.com/tt/images/teams/generic5.png",
-        "logo": null
+        "logo": "logos/union-brescia.png"
       },
       {
         "pos": 2,
@@ -756,7 +756,7 @@
         "pt": 29,
         "forma": "VPPPS",
         "logo_url": "https://cdn.livesoccertv.com/tt/images/teams/generic5.png",
-        "logo": null
+        "logo": "logos/internazionale-ii.png"
       },
       {
         "pos": 8,

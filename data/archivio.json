@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T14:24:27+00:00",
+  "aggiornato": "2026-12-28T16:01:41+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -1921,7 +1921,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/novara-vs-union-brescia/87hchw#5720451",
-      "logo_casa": "logos/novara.png"
+      "logo_casa": "logos/novara.png",
+      "logo_ospite": "logos/union-brescia.png"
     },
     {
       "id": "5720448",
@@ -2508,7 +2509,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-union-brescia/8ukosg#5720456",
-      "logo_ospite": "logos/lumezzane.png"
+      "logo_ospite": "logos/lumezzane.png",
+      "logo_casa": "logos/union-brescia.png"
     },
     {
       "id": "5720459",

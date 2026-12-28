@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T14:24:27+00:00",
+  "aggiornato": "2026-12-28T16:01:41+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -1929,7 +1929,7 @@
       ],
       "url": "https://www.livesoccertv.com/it/match/novara-vs-union-brescia/87hchw#5720451",
       "logo_casa": "logos/novara.png",
-      "logo_ospite": null
+      "logo_ospite": "logos/union-brescia.png"
     },
     {
       "id": "5720448",
@@ -2517,7 +2517,7 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-union-brescia/8ukosg#5720456",
-      "logo_casa": null,
+      "logo_casa": "logos/union-brescia.png",
       "logo_ospite": "logos/lumezzane.png"
     },
     {
@@ -2994,7 +2994,7 @@
       ],
       "url": "https://www.livesoccertv.com/it/match/athletic-carpi-vs-union-brescia/iwyu3e#5720467",
       "logo_casa": "logos/athletic-carpi.png",
-      "logo_ospite": null
+      "logo_ospite": "logos/union-brescia.png"
     },
     {
       "id": "5720472",
@@ -3900,7 +3900,7 @@
       ],
       "url": "https://www.livesoccertv.com/it/match/desenzano-calvina-vs-union-brescia/euzxig#5720487",
       "logo_casa": "logos/desenzano-calvina.png",
-      "logo_ospite": null
+      "logo_ospite": "logos/union-brescia.png"
     },
     {
       "id": "5720488",
