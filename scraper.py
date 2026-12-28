@@ -178,6 +178,36 @@ def leggi(file, default):
         return default
 
 
+def leggi_partite(nome):
+    """Partite già salvate, per id. Se il file esiste ma è rotto si ferma, per non perdere lo storico."""
+    file = DATA / nome
+    if not file.exists():
+        return {}
+    try:
+        return {p["id"]: p for p in json.loads(file.read_text(encoding="utf-8"))["dati"]}
+    except (ValueError, KeyError, TypeError):
+        sys.exit(f"{file} è danneggiato: ripristinalo da git. I dati non sono stati toccati.")
+
+
+def unisci(vecchia, nuova):
+    """Aggiorna una partita senza cancellare risultato, orario, canali o loghi già noti."""
+    return {**vecchia, **{k: v for k, v in nuova.items() if v not in (None, "", [])}}
+
+
+def aggiorna_archivio(archivio, partite_note, oggi):
+    """Le partite dei giorni passati entrano nell'archivio e ci restano."""
+    for p in partite_note:
+        if p["data"] < oggi:
+            archivio[p["id"]] = unisci(archivio.get(p["id"], {}), p)
+        else:
+            archivio.pop(p["id"], None)  # rinviata: tornerà in archivio dopo la nuova data
+    return archivio
+
+
+def per_data(partite_per_id):
+    return sorted(partite_per_id.values(), key=lambda p: (p["data"], p["ora"] or ""))
+
+
 def salva(nome, contenuto):
     file = DATA / nome
     vecchio = leggi(file, {})
@@ -205,21 +235,30 @@ def main():
         sys.exit(f"Scraping incompleto (gironi={len(gironi)}, squadre={totale}, "
                  f"partite={len(nuove)}). Vedi debug.html; i dati non sono stati toccati.")
 
+    # si leggono prima di tutto: se un file è rotto non si scrive nulla
+    tutte = leggi_partite("partite.json")
+    archivio = leggi_partite("archivio.json")
+
     squadre = [s for v in gironi.values() for s in v]
     scarica_loghi(squadre)
 
     # le partite si accumulano nel tempo (la pagina ne mostra solo alcune)
-    archivio = {p["id"]: p for p in leggi(DATA / "partite.json", {}).get("dati", [])}
     loghi = {s["squadra"]: s["logo"] for s in squadre}
     for p in nuove:
         p["logo_casa"] = loghi.get(p["casa"])
         p["logo_ospite"] = loghi.get(p["ospite"])
-        archivio[p["id"]] = p
+        tutte[p["id"]] = unisci(tutte.get(p["id"], p), p)
+
+    oggi = datetime.now(ROMA).strftime("%Y-%m-%d")
+    aggiorna_archivio(archivio, tutte.values(), oggi)
 
     salva("classifiche.json", gironi)
-    salva("partite.json", sorted(archivio.values(), key=lambda p: (p["data"], p["ora"] or "")))
-    print(f"OK: {totale} squadre, {len(nuove)} partite in pagina, {len(archivio)} in archivio")
+    salva("partite.json", per_data(tutte))
+    salva("archivio.json", per_data(archivio))
+    print(f"OK: {totale} squadre, {len(nuove)} partite in pagina, "
+          f"{len(tutte)} totali, {len(archivio)} passate in archivio")
 
 
 if __name__ == "__main__":
     main()
+
