@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T17:01:52+00:00",
+  "aggiornato": "2026-12-28T19:01:49+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -239,7 +239,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/renate-vs-union-brescia/8vcr1w#5720416",
-      "logo_ospite": "logos/renate.png"
+      "logo_ospite": "logos/renate.png",
+      "logo_casa": "logos/union-brescia.png"
     },
     {
       "id": "5720422",
@@ -689,7 +690,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/ospitaletto-vs-union-brescia/ptjtyw#5720432",
-      "logo_casa": "logos/ospitaletto.png"
+      "logo_casa": "logos/ospitaletto.png",
+      "logo_ospite": "logos/union-brescia.png"
     },
     {
       "id": "5720433",
@@ -1369,7 +1371,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/juventus-ii-vs-union-brescia/dqrq3g#5720436",
-      "logo_ospite": "logos/juventus-ii.png"
+      "logo_ospite": "logos/juventus-ii.png",
+      "logo_casa": "logos/union-brescia.png"
     },
     {
       "id": "5720443",
