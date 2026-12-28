@@ -7,6 +7,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin
@@ -21,6 +22,8 @@ UA = "Mozilla/5.0 (compatible; MatchScheduleBot/1.0; personal use, few requests/
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 LOGHI = ROOT / "logos"
+SQUADRE_PER_GIRO = int(os.environ.get("SQUADRE_PER_GIRO", "12"))  # pagine squadra per esecuzione
+PAUSA = float(os.environ.get("PAUSA_SQUADRE", "2"))  # secondi tra una richiesta e l'altra
 
 
 def testo(el):
@@ -77,7 +80,7 @@ def classifiche(soup):
     return gironi
 
 
-def partite(soup, fuso=ROMA):
+def partite(soup, fuso=ROMA, solo_campionato=False):
     risultato = []
     data = None
     for tr in soup.find_all("tr"):
@@ -91,6 +94,11 @@ def partite(soup, fuso=ROMA):
         link = tr.select_one('a[href*="/match/"]')
         if not (data and link):
             continue
+
+        if solo_campionato:
+            comp = tr.select_one('a[href*="/competitions/"]')
+            if comp and "lega-pro-1" not in comp["href"]:
+                continue  # coppa o amichevole: non è il campionato
 
         nome = testo(link)
         m = re.match(r"^(.*?)\s+(\d+)\s*-\s*(\d+)\s+(.*)$", nome)
@@ -171,6 +179,41 @@ def scarica_loghi(squadre):
             print(f"Errore logo {s['squadra']}: HTTP {r.status_code}")
 
 
+def scegli_squadre(squadre, stato):
+    """Le squadre lette meno di recente per prime: a ogni giro si coprono quelle rimaste indietro."""
+    ordine = sorted(squadre, key=lambda s: stato.get(s["id"], ""))
+    return ordine[:SQUADRE_PER_GIRO]
+
+
+def scarica_squadre(squadre, stato, nomi):
+    """Legge la pagina di alcune squadre (a rotazione) e ne ricava partite giocate e future.
+    Un errore su una squadra non ferma le altre; un blocco del sito (403/429) interrompe il giro."""
+    trovate = []
+    for s in scegli_squadre(squadre, stato):
+        url = urljoin(URL, f"/it/teams/italy/{s['id']}/")
+        try:
+            r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "it"}, timeout=30)
+        except requests.RequestException as e:
+            print(f"Squadra {s['squadra']}: errore di rete ({e})")
+            continue
+        if r.status_code in (403, 429):
+            print(f"Il sito blocca le richieste (HTTP {r.status_code}): giro squadre interrotto.")
+            break
+        if not r.ok:
+            print(f"Squadra {s['squadra']}: HTTP {r.status_code}")
+            continue
+        fuso = ZoneInfo(os.environ.get("PAGE_TZ", "America/New_York"))
+        trovate_squadra = [
+            p for p in partite(BeautifulSoup(r.text, "html.parser"), fuso, solo_campionato=True)
+            if p["casa"] in nomi and p["ospite"] in nomi  # solo partite tra squadre di Serie C
+        ]
+        stato[s["id"]] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        print(f"Squadra {s['squadra']}: {len(trovate_squadra)} partite")
+        trovate += trovate_squadra
+        time.sleep(PAUSA)
+    return trovate
+
+
 def leggi(file, default):
     try:
         return json.loads(file.read_text(encoding="utf-8"))
@@ -249,6 +292,18 @@ def main():
         p["logo_ospite"] = loghi.get(p["ospite"])
         tutte[p["id"]] = unisci(tutte.get(p["id"], p), p)
 
+    # pagine delle singole squadre: recuperano partite che la pagina del campionato non mostra più
+    dalle_squadre = []
+    if not offline:
+        stato = leggi(DATA / "stato_squadre.json", {})
+        dalle_squadre = scarica_squadre(squadre, stato, {s["squadra"] for s in squadre})
+        for p in dalle_squadre:
+            p["logo_casa"] = loghi.get(p["casa"])
+            p["logo_ospite"] = loghi.get(p["ospite"])
+            tutte[p["id"]] = unisci(tutte.get(p["id"], p), p)
+        (DATA / "stato_squadre.json").write_text(
+            json.dumps(stato, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8")
+
     oggi = datetime.now(ROMA).strftime("%Y-%m-%d")
     aggiorna_archivio(archivio, tutte.values(), oggi)
 
@@ -256,6 +311,7 @@ def main():
     salva("partite.json", per_data(tutte))
     salva("archivio.json", per_data(archivio))
     print(f"OK: {totale} squadre, {len(nuove)} partite in pagina, "
+          f"{len(dalle_squadre)} lette dalle pagine squadra, "
           f"{len(tutte)} totali, {len(archivio)} passate in archivio")
 
 
