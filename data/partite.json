@@ -1,6 +1,682 @@
 {
-  "aggiornato": "2026-12-23T17:36:36+00:00",
+  "aggiornato": "2026-12-28T14:15:19+00:00",
   "dati": [
+    {
+      "id": "5720423",
+      "data": "2026-11-20",
+      "ora": "20:30",
+      "casa": "Trento",
+      "ospite": "Cittadella",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV",
+        "Sky Sport Mix"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-trento/1fkd4t#5720423",
+      "logo_casa": "logos/trento.png",
+      "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720424",
+      "data": "2026-11-21",
+      "ora": "14:30",
+      "casa": "Treviso",
+      "ospite": "Pergolettese",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/treviso-vs-pergolettese/g6w8e#5720424",
+      "logo_casa": "logos/treviso.png",
+      "logo_ospite": "logos/pizzighettone.png"
+    },
+    {
+      "id": "5720419",
+      "data": "2026-11-21",
+      "ora": "17:30",
+      "casa": "Folgore Caratese",
+      "ospite": "Union ArzignanoChiampo",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-union-arzignanochiampo/1pqwqz#5720419",
+      "logo_casa": "logos/caratese.png",
+      "logo_ospite": "logos/union-arzignanochiampo.png"
+    },
+    {
+      "id": "5720420",
+      "data": "2026-11-21",
+      "ora": "17:30",
+      "casa": "Giana Erminio",
+      "ospite": "Juventus II",
+      "gol_casa": 1,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/giana-erminio-vs-juventus-ii/2spjnz#5720420",
+      "logo_casa": "logos/giana-erminio.png",
+      "logo_ospite": "logos/juventus-ii.png"
+    },
+    {
+      "id": "5720416",
+      "data": "2026-11-22",
+      "ora": "12:30",
+      "casa": "Union Brescia",
+      "ospite": "Renate",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/renate-vs-union-brescia/8vcr1w#5720416",
+      "logo_casa": null,
+      "logo_ospite": "logos/renate.png"
+    },
+    {
+      "id": "5720422",
+      "data": "2026-11-22",
+      "ora": "12:30",
+      "casa": "Pro Vercelli",
+      "ospite": "Novara",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 258",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-pro-vercelli/9coui#5720422",
+      "logo_casa": "logos/pro-vercelli.png",
+      "logo_ospite": "logos/novara.png"
+    },
+    {
+      "id": "5720415",
+      "data": "2026-11-22",
+      "ora": "14:30",
+      "casa": "Alcione",
+      "ospite": "Ospitaletto",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/alcione-vs-ospitaletto/gt6fnf#5720415",
+      "logo_casa": "logos/alcione.png",
+      "logo_ospite": "logos/ospitaletto.png"
+    },
+    {
+      "id": "5720421",
+      "data": "2026-11-23",
+      "ora": "20:45",
+      "casa": "Lecco",
+      "ospite": "Lumezzane",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "RAI Sport 1",
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "RaiPlay",
+        "Sky Sport Max"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-lecco/dzqk7#5720421",
+      "logo_casa": "logos/lecco.png",
+      "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5720427",
+      "data": "2026-11-28",
+      "ora": "14:30",
+      "casa": "Athletic Carpi",
+      "ospite": "Lecco",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lecco-vs-athletic-carpi/3zpe8y#5720427",
+      "logo_casa": "logos/athletic-carpi.png",
+      "logo_ospite": "logos/lecco.png"
+    },
+    {
+      "id": "5720431",
+      "data": "2026-11-28",
+      "ora": "14:30",
+      "casa": "Novara",
+      "ospite": "Alcione",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-alcione/3jpyi0#5720431",
+      "logo_casa": "logos/novara.png",
+      "logo_ospite": "logos/alcione.png"
+    },
+    {
+      "id": "5720432",
+      "data": "2026-11-28",
+      "ora": "17:30",
+      "casa": "Ospitaletto",
+      "ospite": "Union Brescia",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/ospitaletto-vs-union-brescia/ptjtyw#5720432",
+      "logo_casa": "logos/ospitaletto.png",
+      "logo_ospite": null
+    },
+    {
+      "id": "5720433",
+      "data": "2026-11-28",
+      "ora": "17:30",
+      "casa": "Pergolettese",
+      "ospite": "Giana Erminio",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pergolettese-vs-giana-erminio/z7gbo#5720433",
+      "logo_casa": "logos/pizzighettone.png",
+      "logo_ospite": "logos/giana-erminio.png"
+    },
+    {
+      "id": "5720426",
+      "data": "2026-11-29",
+      "ora": "12:30",
+      "casa": "Union ArzignanoChiampo",
+      "ospite": "Trento",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 259",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/union-arzignanochiampo-vs-trento/3vk3zb#5720426",
+      "logo_casa": "logos/union-arzignanochiampo.png",
+      "logo_ospite": "logos/trento.png"
+    },
+    {
+      "id": "5720428",
+      "data": "2026-11-29",
+      "ora": "14:30",
+      "casa": "Cittadella",
+      "ospite": "Pro Vercelli",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-pro-vercelli/8nl8o#5720428",
+      "logo_casa": "logos/as-cittadella.png",
+      "logo_ospite": "logos/pro-vercelli.png"
+    },
+    {
+      "id": "5720429",
+      "data": "2026-11-29",
+      "ora": "14:30",
+      "casa": "Juventus II",
+      "ospite": "Dolomiti Bellunesi",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/juventus-ii-vs-dolomiti-bellunesi/7ficqp#5720429",
+      "logo_casa": "logos/juventus-ii.png",
+      "logo_ospite": "logos/dolomiti-bellunesi.png"
+    },
+    {
+      "id": "5720425",
+      "data": "2026-11-29",
+      "ora": "17:30",
+      "casa": "AlbinoLeffe",
+      "ospite": "Treviso",
+      "gol_casa": 3,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-treviso/8s43a#5720425",
+      "logo_casa": "logos/uc-albinoleffe.png",
+      "logo_ospite": "logos/treviso.png"
+    },
+    {
+      "id": "5720434",
+      "data": "2026-11-29",
+      "ora": "17:30",
+      "casa": "Renate",
+      "ospite": "Folgore Caratese",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 257",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/renate-vs-folgore-caratese/g6f5l#5720434",
+      "logo_casa": "logos/renate.png",
+      "logo_ospite": "logos/caratese.png"
+    },
+    {
+      "id": "5720442",
+      "data": "2026-12-04",
+      "ora": "20:30",
+      "casa": "Pro Vercelli",
+      "ospite": "Lumezzane",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "Sky Sport Max",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-pro-vercelli/dtfs6#5720442",
+      "logo_casa": "logos/pro-vercelli.png",
+      "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5720438",
+      "data": "2026-12-05",
+      "ora": "14:30",
+      "casa": "Dolomiti Bellunesi",
+      "ospite": "Cittadella",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-dolomiti-bellunesi/3h4bon#5720438",
+      "logo_casa": "logos/dolomiti-bellunesi.png",
+      "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720444",
+      "data": "2026-12-06",
+      "ora": "12:30",
+      "casa": "Treviso",
+      "ospite": "Union ArzignanoChiampo",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 259",
+        "SKY Go Italia",
+        "NOW TV",
+        "Sky Sport Mix"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/treviso-vs-union-arzignanochiampo/1ll1fs#5720444",
+      "logo_casa": "logos/treviso.png",
+      "logo_ospite": "logos/union-arzignanochiampo.png"
+    },
+    {
+      "id": "5720436",
+      "data": "2026-12-06",
+      "ora": "14:30",
+      "casa": "Union Brescia",
+      "ospite": "Juventus II",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/juventus-ii-vs-union-brescia/dqrq3g#5720436",
+      "logo_casa": null,
+      "logo_ospite": "logos/juventus-ii.png"
+    },
+    {
+      "id": "5720443",
+      "data": "2026-12-06",
+      "ora": "14:30",
+      "casa": "Trento",
+      "ospite": "Renate",
+      "gol_casa": 0,
+      "gol_ospite": 4,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/renate-vs-trento/1rncnw#5720443",
+      "logo_casa": "logos/trento.png",
+      "logo_ospite": "logos/renate.png"
+    },
+    {
+      "id": "5720441",
+      "data": "2026-12-06",
+      "ora": "17:30",
+      "casa": "Lecco",
+      "ospite": "Ospitaletto",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lecco-vs-ospitaletto/7gc3r4#5720441",
+      "logo_casa": "logos/lecco.png",
+      "logo_ospite": "logos/ospitaletto.png"
+    },
+    {
+      "id": "5720435",
+      "data": "2026-12-06",
+      "ora": "17:30",
+      "casa": "Alcione",
+      "ospite": "Pergolettese",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 257",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pergolettese-vs-alcione/4659mx#5720435",
+      "logo_casa": "logos/alcione.png",
+      "logo_ospite": "logos/pizzighettone.png"
+    },
+    {
+      "id": "5832448",
+      "data": "2026-12-08",
+      "ora": "15:00",
+      "casa": "Athletic Carpi",
+      "ospite": "Cittadella",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV",
+        "Sky Sport Mix"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-athletic-carpi/3h57bo#5832448",
+      "logo_casa": "logos/athletic-carpi.png",
+      "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720450",
+      "data": "2026-12-12",
+      "ora": "14:30",
+      "casa": "Lumezzane",
+      "ospite": "Treviso",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-treviso/dx3gg#5720450",
+      "logo_casa": "logos/lumezzane.png",
+      "logo_ospite": "logos/treviso.png"
+    },
+    {
+      "id": "5720452",
+      "data": "2026-12-12",
+      "ora": "17:30",
+      "casa": "Ospitaletto",
+      "ospite": "Giana Erminio",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/giana-erminio-vs-ospitaletto/9a6nnf#5720452",
+      "logo_casa": "logos/ospitaletto.png",
+      "logo_ospite": "logos/giana-erminio.png"
+    },
+    {
+      "id": "5720445",
+      "data": "2026-12-12",
+      "ora": "17:30",
+      "casa": "AlbinoLeffe",
+      "ospite": "Lecco",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-lecco/8u7nj#5720445",
+      "logo_casa": "logos/uc-albinoleffe.png",
+      "logo_ospite": "logos/lecco.png"
+    },
+    {
+      "id": "5720454",
+      "data": "2026-12-12",
+      "ora": "17:30",
+      "casa": "Renate",
+      "ospite": "Pro Vercelli",
+      "gol_casa": 5,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-renate/dzaou#5720454",
+      "logo_casa": "logos/renate.png",
+      "logo_ospite": "logos/pro-vercelli.png"
+    },
+    {
+      "id": "5720447",
+      "data": "2026-12-13",
+      "ora": "12:30",
+      "casa": "Athletic Carpi",
+      "ospite": "Trento",
+      "gol_casa": 1,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 258",
+        "SKY Go Italia",
+        "Sky Sport Arena",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/trento-vs-athletic-carpi/7ajal3#5720447",
+      "logo_casa": "logos/athletic-carpi.png",
+      "logo_ospite": "logos/trento.png"
+    },
+    {
+      "id": "5720449",
+      "data": "2026-12-13",
+      "ora": "12:30",
+      "casa": "Juventus II",
+      "ospite": "Folgore Caratese",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 257",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-juventus-ii/1yhdeq#5720449",
+      "logo_casa": "logos/juventus-ii.png",
+      "logo_ospite": "logos/caratese.png"
+    },
+    {
+      "id": "5720451",
+      "data": "2026-12-13",
+      "ora": "14:30",
+      "casa": "Novara",
+      "ospite": "Union Brescia",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-union-brescia/87hchw#5720451",
+      "logo_casa": "logos/novara.png",
+      "logo_ospite": null
+    },
+    {
+      "id": "5720448",
+      "data": "2026-12-13",
+      "ora": "14:30",
+      "casa": "Cittadella",
+      "ospite": "Alcione",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-alcione/3h3vv6#5720448",
+      "logo_casa": "logos/as-cittadella.png",
+      "logo_ospite": "logos/alcione.png"
+    },
+    {
+      "id": "5720446",
+      "data": "2026-12-13",
+      "ora": "14:30",
+      "casa": "Union ArzignanoChiampo",
+      "ospite": "Dolomiti Bellunesi",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/union-arzignanochiampo-vs-dolomiti-bellunesi/6y7vzp#5720446",
+      "logo_casa": "logos/union-arzignanochiampo.png",
+      "logo_ospite": "logos/dolomiti-bellunesi.png"
+    },
+    {
+      "id": "5720453",
+      "data": "2026-12-13",
+      "ora": "14:30",
+      "casa": "Pergolettese",
+      "ospite": "Desenzano Calvina",
+      "gol_casa": 2,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pergolettese-vs-desenzano-calvina/2eapr1#5720453",
+      "logo_casa": "logos/pizzighettone.png",
+      "logo_ospite": "logos/desenzano-calvina.png"
+    },
+    {
+      "id": "5720463",
+      "data": "2026-12-19",
+      "ora": "14:30",
+      "casa": "Trento",
+      "ospite": "Novara",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-trento/1h8xl8#5720463",
+      "logo_casa": "logos/trento.png",
+      "logo_ospite": "logos/novara.png"
+    },
+    {
+      "id": "5720455",
+      "data": "2026-12-19",
+      "ora": "14:30",
+      "casa": "Alcione",
+      "ospite": "Juventus II",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/juventus-ii-vs-alcione/7fhpm0#5720455",
+      "logo_casa": "logos/alcione.png",
+      "logo_ospite": "logos/juventus-ii.png"
+    },
+    {
+      "id": "5720457",
+      "data": "2026-12-20",
+      "ora": "12:30",
+      "casa": "Desenzano Calvina",
+      "ospite": "Cittadella",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 258",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-desenzano-calvina/1vlanq#5720457",
+      "logo_casa": "logos/desenzano-calvina.png",
+      "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720458",
+      "data": "2026-12-20",
+      "ora": "12:30",
+      "casa": "Dolomiti Bellunesi",
+      "ospite": "Pergolettese",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 259",
+        "SKY Go Italia",
+        "Sky Sport Arena",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pergolettese-vs-dolomiti-bellunesi/465qys#5720458",
+      "logo_casa": "logos/dolomiti-bellunesi.png",
+      "logo_ospite": "logos/pizzighettone.png"
+    },
     {
       "id": "5720456",
       "data": "2026-12-20",
@@ -17,6 +693,57 @@
       "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-union-brescia/8ukosg#5720456",
       "logo_casa": null,
       "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5720459",
+      "data": "2026-12-20",
+      "ora": "14:30",
+      "casa": "Folgore Caratese",
+      "ospite": "Ospitaletto",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-ospitaletto/7owty6#5720459",
+      "logo_casa": "logos/caratese.png",
+      "logo_ospite": "logos/ospitaletto.png"
+    },
+    {
+      "id": "5720460",
+      "data": "2026-12-20",
+      "ora": "14:30",
+      "casa": "Giana Erminio",
+      "ospite": "Union ArzignanoChiampo",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/giana-erminio-vs-union-arzignanochiampo/2i7mcq#5720460",
+      "logo_casa": "logos/giana-erminio.png",
+      "logo_ospite": "logos/union-arzignanochiampo.png"
+    },
+    {
+      "id": "5720462",
+      "data": "2026-12-20",
+      "ora": "14:30",
+      "casa": "Pro Vercelli",
+      "ospite": "AlbinoLeffe",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-pro-vercelli/8p7k3#5720462",
+      "logo_casa": "logos/pro-vercelli.png",
+      "logo_ospite": "logos/uc-albinoleffe.png"
     },
     {
       "id": "5721220",
@@ -167,6 +894,662 @@
       "url": "https://www.livesoccertv.com/it/match/sorrento-vs-salernitana/rtxlv#5721234",
       "logo_casa": "logos/sorrento.png",
       "logo_ospite": "logos/salernitana.png"
+    },
+    {
+      "id": "5720470",
+      "data": "2027-01-03",
+      "ora": "12:30",
+      "casa": "Lumezzane",
+      "ospite": "Ospitaletto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-ospitaletto/7fhvtr#5720470",
+      "logo_casa": "logos/lumezzane.png",
+      "logo_ospite": "logos/ospitaletto.png"
+    },
+    {
+      "id": "5720466",
+      "data": "2027-01-03",
+      "ora": "14:30",
+      "casa": "Union ArzignanoChiampo",
+      "ospite": "Lecco",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lecco-vs-union-arzignanochiampo/1lqeq1#5720466",
+      "logo_casa": "logos/union-arzignanochiampo.png",
+      "logo_ospite": "logos/lecco.png"
+    },
+    {
+      "id": "5720467",
+      "data": "2027-01-03",
+      "ora": "17:30",
+      "casa": "Athletic Carpi",
+      "ospite": "Union Brescia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/athletic-carpi-vs-union-brescia/iwyu3e#5720467",
+      "logo_casa": "logos/athletic-carpi.png",
+      "logo_ospite": null
+    },
+    {
+      "id": "5720472",
+      "data": "2027-01-03",
+      "ora": "17:30",
+      "casa": "Pergolettese",
+      "ospite": "Cittadella",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-pergolettese/ag8lb#5720472",
+      "logo_casa": "logos/pizzighettone.png",
+      "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720474",
+      "data": "2027-01-03",
+      "ora": "17:30",
+      "casa": "Treviso",
+      "ospite": "Trento",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/treviso-vs-trento/1rjwlw#5720474",
+      "logo_casa": "logos/treviso.png",
+      "logo_ospite": "logos/trento.png"
+    },
+    {
+      "id": "5720473",
+      "data": "2027-01-03",
+      "ora": "17:30",
+      "casa": "Renate",
+      "ospite": "Alcione",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/renate-vs-alcione/3zkorc#5720473",
+      "logo_casa": "logos/renate.png",
+      "logo_ospite": "logos/alcione.png"
+    },
+    {
+      "id": "5720468",
+      "data": "2027-01-03",
+      "ora": "17:30",
+      "casa": "Desenzano Calvina",
+      "ospite": "Pro Vercelli",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-desenzano-calvina/28z9cq#5720468",
+      "logo_casa": "logos/desenzano-calvina.png",
+      "logo_ospite": "logos/pro-vercelli.png"
+    },
+    {
+      "id": "5720477",
+      "data": "2027-01-09",
+      "ora": "14:30",
+      "casa": "Cittadella",
+      "ospite": "Renate",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-renate/8rrj6#5720477",
+      "logo_casa": "logos/as-cittadella.png",
+      "logo_ospite": "logos/renate.png"
+    },
+    {
+      "id": "5720484",
+      "data": "2027-01-09",
+      "ora": "14:30",
+      "casa": "Trento",
+      "ospite": "Desenzano Calvina",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/trento-vs-desenzano-calvina/4v8daj#5720484",
+      "logo_casa": "logos/trento.png",
+      "logo_ospite": "logos/desenzano-calvina.png"
+    },
+    {
+      "id": "5720480",
+      "data": "2027-01-09",
+      "ora": "14:30",
+      "casa": "Juventus II",
+      "ospite": "Athletic Carpi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/juventus-ii-vs-athletic-carpi/7fjn06#5720480",
+      "logo_casa": "logos/juventus-ii.png",
+      "logo_ospite": "logos/athletic-carpi.png"
+    },
+    {
+      "id": "5720481",
+      "data": "2027-01-09",
+      "ora": "17:30",
+      "casa": "Lecco",
+      "ospite": "Treviso",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/treviso-vs-lecco/e40ad#5720481",
+      "logo_casa": "logos/lecco.png",
+      "logo_ospite": "logos/treviso.png"
+    },
+    {
+      "id": "5720483",
+      "data": "2027-01-09",
+      "ora": "17:30",
+      "casa": "Pro Vercelli",
+      "ospite": "Union ArzignanoChiampo",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-union-arzignanochiampo/1ldleh#5720483",
+      "logo_casa": "logos/pro-vercelli.png",
+      "logo_ospite": "logos/union-arzignanochiampo.png"
+    },
+    {
+      "id": "5720475",
+      "data": "2027-01-10",
+      "ora": "12:30",
+      "casa": "Alcione",
+      "ospite": "Dolomiti Bellunesi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/alcione-vs-dolomiti-bellunesi/bca6pe#5720475",
+      "logo_casa": "logos/alcione.png",
+      "logo_ospite": "logos/dolomiti-bellunesi.png"
+    },
+    {
+      "id": "5720476",
+      "data": "2027-01-10",
+      "ora": "17:30",
+      "casa": "Union Brescia",
+      "ospite": "Pergolettese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pergolettese-vs-union-brescia/954aj1#5720476",
+      "logo_casa": null,
+      "logo_ospite": "logos/pizzighettone.png"
+    },
+    {
+      "id": "5720482",
+      "data": "2027-01-10",
+      "ora": "17:30",
+      "casa": "Ospitaletto",
+      "ospite": "AlbinoLeffe",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-ospitaletto/6qz4qf#5720482",
+      "logo_casa": "logos/ospitaletto.png",
+      "logo_ospite": "logos/uc-albinoleffe.png"
+    },
+    {
+      "id": "5720485",
+      "data": "2027-01-16",
+      "ora": "14:30",
+      "casa": "Union ArzignanoChiampo",
+      "ospite": "Ospitaletto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/union-arzignanochiampo-vs-ospitaletto/bcjvvm#5720485",
+      "logo_casa": "logos/union-arzignanochiampo.png",
+      "logo_ospite": "logos/ospitaletto.png"
+    },
+    {
+      "id": "5720493",
+      "data": "2027-01-16",
+      "ora": "14:30",
+      "casa": "Pergolettese",
+      "ospite": "Juventus II",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pergolettese-vs-juventus-ii/1ylzp3#5720493",
+      "logo_casa": "logos/pizzighettone.png",
+      "logo_ospite": "logos/juventus-ii.png"
+    },
+    {
+      "id": "5720494",
+      "data": "2027-01-16",
+      "ora": "17:30",
+      "casa": "Treviso",
+      "ospite": "Alcione",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/treviso-vs-alcione/3zfiev#5720494",
+      "logo_casa": "logos/treviso.png",
+      "logo_ospite": "logos/alcione.png"
+    },
+    {
+      "id": "5720492",
+      "data": "2027-01-16",
+      "ora": "17:30",
+      "casa": "Novara",
+      "ospite": "Renate",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-renate/9h120#5720492",
+      "logo_casa": "logos/novara.png",
+      "logo_ospite": "logos/renate.png"
+    },
+    {
+      "id": "5720487",
+      "data": "2027-01-17",
+      "ora": "12:30",
+      "casa": "Desenzano Calvina",
+      "ospite": "Union Brescia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/desenzano-calvina-vs-union-brescia/euzxig#5720487",
+      "logo_casa": "logos/desenzano-calvina.png",
+      "logo_ospite": null
+    },
+    {
+      "id": "5720491",
+      "data": "2027-01-17",
+      "ora": "14:30",
+      "casa": "Lumezzane",
+      "ospite": "Cittadella",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-lumezzane/8n4lq#5720491",
+      "logo_casa": "logos/lumezzane.png",
+      "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720490",
+      "data": "2027-01-17",
+      "ora": "17:30",
+      "casa": "Lecco",
+      "ospite": "Trento",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lecco-vs-trento/1rpjnn#5720490",
+      "logo_casa": "logos/lecco.png",
+      "logo_ospite": "logos/trento.png"
+    },
+    {
+      "id": "5720489",
+      "data": "2027-01-17",
+      "ora": "17:30",
+      "casa": "Folgore Caratese",
+      "ospite": "Pro Vercelli",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-folgore-caratese/g0qw3#5720489",
+      "logo_casa": "logos/caratese.png",
+      "logo_ospite": "logos/pro-vercelli.png"
+    },
+    {
+      "id": "5720498",
+      "data": "2027-01-23",
+      "ora": "14:30",
+      "casa": "Cittadella",
+      "ospite": "Athletic Carpi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-athletic-carpi/3h57bo#5720498",
+      "logo_casa": "logos/as-cittadella.png",
+      "logo_ospite": "logos/athletic-carpi.png"
+    },
+    {
+      "id": "5720503",
+      "data": "2027-01-23",
+      "ora": "17:30",
+      "casa": "Pro Vercelli",
+      "ospite": "Treviso",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-treviso/dxoke#5720503",
+      "logo_casa": "logos/pro-vercelli.png",
+      "logo_ospite": "logos/treviso.png"
+    },
+    {
+      "id": "5720496",
+      "data": "2027-01-23",
+      "ora": "17:30",
+      "casa": "Alcione",
+      "ospite": "Folgore Caratese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-alcione/45yj46#5720496",
+      "logo_casa": "logos/alcione.png",
+      "logo_ospite": "logos/caratese.png"
+    },
+    {
+      "id": "5720504",
+      "data": "2027-01-23",
+      "ora": "17:30",
+      "casa": "Renate",
+      "ospite": "Lumezzane",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-renate/dypjo#5720504",
+      "logo_casa": "logos/renate.png",
+      "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5720501",
+      "data": "2027-01-24",
+      "ora": "14:30",
+      "casa": "Juventus II",
+      "ospite": "Ospitaletto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/juventus-ii-vs-ospitaletto/bykdx0#5720501",
+      "logo_casa": "logos/juventus-ii.png",
+      "logo_ospite": "logos/ospitaletto.png"
+    },
+    {
+      "id": "5720502",
+      "data": "2027-01-24",
+      "ora": "14:30",
+      "casa": "Pergolettese",
+      "ospite": "Novara",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-pergolettese/b7rsq#5720502",
+      "logo_casa": "logos/pizzighettone.png",
+      "logo_ospite": "logos/novara.png"
+    },
+    {
+      "id": "5720500",
+      "data": "2027-01-24",
+      "ora": "17:30",
+      "casa": "Giana Erminio",
+      "ospite": "Lecco",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lecco-vs-giana-erminio/w3tgd#5720500",
+      "logo_casa": "logos/giana-erminio.png",
+      "logo_ospite": "logos/lecco.png"
+    },
+    {
+      "id": "5720499",
+      "data": "2027-01-24",
+      "ora": "17:30",
+      "casa": "Desenzano Calvina",
+      "ospite": "Union ArzignanoChiampo",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/union-arzignanochiampo-vs-desenzano-calvina/4l83ld#5720499",
+      "logo_casa": "logos/desenzano-calvina.png",
+      "logo_ospite": "logos/union-arzignanochiampo.png"
+    },
+    {
+      "id": "5861365",
+      "data": "2027-01-25",
+      "ora": "20:45",
+      "casa": "Union Brescia",
+      "ospite": "Trento",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/trento-vs-union-brescia/djy62j#5861365",
+      "logo_casa": null,
+      "logo_ospite": "logos/trento.png"
+    },
+    {
+      "id": "5720514",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Treviso",
+      "ospite": "Union Brescia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/treviso-vs-union-brescia/8v513v#5720514",
+      "logo_casa": "logos/treviso.png",
+      "logo_ospite": null
+    },
+    {
+      "id": "5720509",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Juventus II",
+      "ospite": "Cittadella",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-juventus-ii/1hsrnq#5720509",
+      "logo_casa": "logos/juventus-ii.png",
+      "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720513",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Trento",
+      "ospite": "Giana Erminio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/giana-erminio-vs-trento/2pn822#5720513",
+      "logo_casa": "logos/trento.png",
+      "logo_ospite": "logos/giana-erminio.png"
+    },
+    {
+      "id": "5720512",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Ospitaletto",
+      "ospite": "Athletic Carpi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/athletic-carpi-vs-ospitaletto/gt9c0u#5720512",
+      "logo_casa": "logos/ospitaletto.png",
+      "logo_ospite": "logos/athletic-carpi.png"
+    },
+    {
+      "id": "5720510",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Lecco",
+      "ospite": "Desenzano Calvina",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lecco-vs-desenzano-calvina/29eh9s#5720510",
+      "logo_casa": "logos/lecco.png",
+      "logo_ospite": "logos/desenzano-calvina.png"
+    },
+    {
+      "id": "5720506",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Union ArzignanoChiampo",
+      "ospite": "AlbinoLeffe",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-union-arzignanochiampo/1ab35a#5720506",
+      "logo_casa": "logos/union-arzignanochiampo.png",
+      "logo_ospite": "logos/uc-albinoleffe.png"
+    },
+    {
+      "id": "5720505",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Alcione",
+      "ospite": "Pro Vercelli",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-alcione/3z3r8u#5720505",
+      "logo_casa": "logos/alcione.png",
+      "logo_ospite": "logos/pro-vercelli.png"
+    },
+    {
+      "id": "5720507",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Dolomiti Bellunesi",
+      "ospite": "Renate",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/renate-vs-dolomiti-bellunesi/3zl5pe#5720507",
+      "logo_casa": "logos/dolomiti-bellunesi.png",
+      "logo_ospite": "logos/renate.png"
+    },
+    {
+      "id": "5720508",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Folgore Caratese",
+      "ospite": "Pergolettese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-pergolettese/iflcb#5720508",
+      "logo_casa": "logos/caratese.png",
+      "logo_ospite": "logos/pizzighettone.png"
     }
   ]
 }
