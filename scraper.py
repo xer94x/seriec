@@ -247,6 +247,23 @@ def aggiorna_archivio(archivio, partite_note, oggi):
     return archivio
 
 
+def stagione(data):
+    """'2026-12-20' -> '2026-27' (la stagione cambia il 1 luglio)."""
+    anno, mese = int(data[:4]), int(data[5:7])
+    inizio = anno if mese >= 7 else anno - 1
+    return f"{inizio}-{(inizio + 1) % 100:02d}"
+
+
+def stagioni_vecchie(archivio, oggi):
+    """Toglie da archivio.json (stagione corrente) le partite di stagioni passate, divise per stagione."""
+    corrente = stagione(oggi)
+    vecchie = {}
+    for pid in [i for i, p in archivio.items() if stagione(p["data"]) != corrente]:
+        p = archivio.pop(pid)
+        vecchie.setdefault(stagione(p["data"]), {})[pid] = p
+    return vecchie
+
+
 def per_data(partite_per_id):
     return sorted(partite_per_id.values(), key=lambda p: (p["data"], p["ora"] or ""))
 
@@ -307,6 +324,19 @@ def main():
     oggi = datetime.now(ROMA).strftime("%Y-%m-%d")
     aggiorna_archivio(archivio, tutte.values(), oggi)
 
+    # stagioni concluse: archivio-AAAA-AA.json (si leggono tutti prima di scrivere)
+    vecchie = stagioni_vecchie(archivio, oggi)
+    storici = {}
+    for nome_stagione, nuove_vecchie in vecchie.items():
+        storico = leggi_partite(f"archivio-{nome_stagione}.json")
+        for pid, p in nuove_vecchie.items():
+            storico[pid] = unisci(storico.get(pid, {}), p)
+        storici[nome_stagione] = storico
+    for nome_stagione, storico in storici.items():
+        salva(f"archivio-{nome_stagione}.json", per_data(storico))
+    stagioni = sorted({f.name[9:-5] for f in DATA.glob("archivio-*.json")} | set(storici))
+    salva("archivio_indice.json", {"corrente": stagione(oggi), "precedenti": stagioni})
+
     salva("classifiche.json", gironi)
     salva("partite.json", per_data(tutte))
     salva("archivio.json", per_data(archivio))
@@ -317,4 +347,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
