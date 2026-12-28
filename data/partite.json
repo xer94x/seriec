@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T14:15:19+00:00",
+  "aggiornato": "2026-12-28T14:17:14+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -71,6 +71,23 @@
       "logo_ospite": "logos/juventus-ii.png"
     },
     {
+      "id": "5720801",
+      "data": "2026-11-21",
+      "ora": "17:30",
+      "casa": "Pineto",
+      "ospite": "Pescara",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-pineto/1dk0kv#5720801",
+      "logo_casa": "logos/pineto.jpg",
+      "logo_ospite": "logos/pescara.png"
+    },
+    {
       "id": "5720416",
       "data": "2026-11-22",
       "ora": "12:30",
@@ -121,6 +138,75 @@
       "url": "https://www.livesoccertv.com/it/match/alcione-vs-ospitaletto/gt6fnf#5720415",
       "logo_casa": "logos/alcione.png",
       "logo_ospite": "logos/ospitaletto.png"
+    },
+    {
+      "id": "5720798",
+      "data": "2026-11-22",
+      "ora": "14:30",
+      "casa": "Livorno",
+      "ospite": "Ravenna",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-ravenna/876mq#5720798",
+      "logo_casa": "logos/as-livorno-calcio.png",
+      "logo_ospite": "logos/ravenna.png"
+    },
+    {
+      "id": "5720417",
+      "data": "2026-11-22",
+      "ora": "17:30",
+      "casa": "Desenzano Calvina",
+      "ospite": "AlbinoLeffe",
+      "gol_casa": 1,
+      "gol_ospite": 6,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-desenzano-calvina/1vpti1#5720417",
+      "logo_casa": "logos/desenzano-calvina.png",
+      "logo_ospite": "logos/uc-albinoleffe.png"
+    },
+    {
+      "id": "5720418",
+      "data": "2026-11-22",
+      "ora": "17:30",
+      "casa": "Dolomiti Bellunesi",
+      "ospite": "Athletic Carpi",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/dolomiti-bellunesi-vs-athletic-carpi/bcckfp#5720418",
+      "logo_casa": "logos/dolomiti-bellunesi.png",
+      "logo_ospite": "logos/athletic-carpi.png"
+    },
+    {
+      "id": "5720797",
+      "data": "2026-11-23",
+      "ora": "20:30",
+      "casa": "Grosseto",
+      "ospite": "Nuova Monterosi",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Uno",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-nuova-monterosi/1c1yg2#5720797",
+      "logo_casa": "logos/us-grosseto.png",
+      "logo_ospite": "logos/nuova-monterosi.png"
     },
     {
       "id": "5720421",
@@ -176,6 +262,41 @@
       "logo_ospite": "logos/alcione.png"
     },
     {
+      "id": "5720810",
+      "data": "2026-11-28",
+      "ora": "14:30",
+      "casa": "Pescara",
+      "ospite": "Pianese",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-pianese/bg8ih#5720810",
+      "logo_casa": "logos/pescara.png",
+      "logo_ospite": "logos/pianese.png"
+    },
+    {
+      "id": "5720807",
+      "data": "2026-11-28",
+      "ora": "14:30",
+      "casa": "Nuova Monterosi",
+      "ospite": "Campobasso",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/campobasso-vs-nuova-monterosi/1nq228#5720807",
+      "logo_casa": "logos/nuova-monterosi.png",
+      "logo_ospite": "logos/campobasso.png"
+    },
+    {
       "id": "5720432",
       "data": "2026-11-28",
       "ora": "17:30",
@@ -210,6 +331,24 @@
       "logo_ospite": "logos/giana-erminio.png"
     },
     {
+      "id": "5720430",
+      "data": "2026-11-28",
+      "ora": "17:30",
+      "casa": "Lumezzane",
+      "ospite": "Desenzano Calvina",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 255",
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-desenzano-calvina/28xugg#5720430",
+      "logo_casa": "logos/lumezzane.png",
+      "logo_ospite": "logos/desenzano-calvina.png"
+    },
+    {
       "id": "5720426",
       "data": "2026-11-29",
       "ora": "12:30",
@@ -225,6 +364,24 @@
       "url": "https://www.livesoccertv.com/it/match/union-arzignanochiampo-vs-trento/3vk3zb#5720426",
       "logo_casa": "logos/union-arzignanochiampo.png",
       "logo_ospite": "logos/trento.png"
+    },
+    {
+      "id": "5720813",
+      "data": "2026-11-29",
+      "ora": "12:30",
+      "casa": "Spezia",
+      "ospite": "Pineto",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 257",
+        "SKY Go Italia",
+        "NOW TV",
+        "Sky Sport Mix"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-pineto/1ngcqm#5720813",
+      "logo_casa": "logos/spezia.png",
+      "logo_ospite": "logos/pineto.jpg"
     },
     {
       "id": "5720428",
@@ -259,6 +416,23 @@
       "url": "https://www.livesoccertv.com/it/match/juventus-ii-vs-dolomiti-bellunesi/7ficqp#5720429",
       "logo_casa": "logos/juventus-ii.png",
       "logo_ospite": "logos/dolomiti-bellunesi.png"
+    },
+    {
+      "id": "5720811",
+      "data": "2026-11-29",
+      "ora": "14:30",
+      "casa": "Ravenna",
+      "ospite": "Sassari Torres",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/ravenna-vs-sassari-torres/1dgdua#5720811",
+      "logo_casa": "logos/ravenna.png",
+      "logo_ospite": "logos/sassari-torres.png"
     },
     {
       "id": "5720425",
@@ -330,6 +504,75 @@
       "logo_ospite": "logos/as-cittadella.png"
     },
     {
+      "id": "5720437",
+      "data": "2026-12-05",
+      "ora": "14:30",
+      "casa": "Desenzano Calvina",
+      "ospite": "Athletic Carpi",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/desenzano-calvina-vs-athletic-carpi/89c2jp#5720437",
+      "logo_casa": "logos/desenzano-calvina.png",
+      "logo_ospite": "logos/athletic-carpi.png"
+    },
+    {
+      "id": "5720822",
+      "data": "2026-12-05",
+      "ora": "14:30",
+      "casa": "Sambenedettese",
+      "ospite": "Ravenna",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/ravenna-vs-sambenedettese/j2q8s#5720822",
+      "logo_casa": "logos/sambenedettese.png",
+      "logo_ospite": "logos/ravenna.png"
+    },
+    {
+      "id": "5720815",
+      "data": "2026-12-05",
+      "ora": "14:30",
+      "casa": "Campobasso",
+      "ospite": "Pescara",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-campobasso/9iq2m#5720815",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/pescara.png"
+    },
+    {
+      "id": "5720816",
+      "data": "2026-12-05",
+      "ora": "17:30",
+      "casa": "Forlì",
+      "ospite": "Spezia",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Arena",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-forli/gbyqs#5720816",
+      "logo_casa": "logos/forli.png",
+      "logo_ospite": "logos/spezia.png"
+    },
+    {
       "id": "5720444",
       "data": "2026-12-06",
       "ora": "12:30",
@@ -383,6 +626,40 @@
       "logo_ospite": "logos/renate.png"
     },
     {
+      "id": "5720439",
+      "data": "2026-12-06",
+      "ora": "14:30",
+      "casa": "Folgore Caratese",
+      "ospite": "AlbinoLeffe",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-folgore-caratese/ag8kx#5720439",
+      "logo_casa": "logos/caratese.png",
+      "logo_ospite": "logos/uc-albinoleffe.png"
+    },
+    {
+      "id": "5720440",
+      "data": "2026-12-06",
+      "ora": "14:30",
+      "casa": "Giana Erminio",
+      "ospite": "Novara",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-giana-erminio/otd4i#5720440",
+      "logo_casa": "logos/giana-erminio.png",
+      "logo_ospite": "logos/novara.png"
+    },
+    {
       "id": "5720441",
       "data": "2026-12-06",
       "ora": "17:30",
@@ -417,6 +694,22 @@
       "logo_ospite": "logos/pizzighettone.png"
     },
     {
+      "id": "5720824",
+      "data": "2026-12-06",
+      "ora": "17:30",
+      "casa": "Vado",
+      "ospite": "Nuova Monterosi",
+      "gol_casa": 1,
+      "gol_ospite": 5,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/vado-vs-nuova-monterosi/2kn52e#5720824",
+      "logo_casa": "logos/vado.png",
+      "logo_ospite": "logos/nuova-monterosi.png"
+    },
+    {
       "id": "5832448",
       "data": "2026-12-08",
       "ora": "15:00",
@@ -433,6 +726,42 @@
       "url": "https://www.livesoccertv.com/it/match/cittadella-vs-athletic-carpi/3h57bo#5832448",
       "logo_casa": "logos/athletic-carpi.png",
       "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5832450",
+      "data": "2026-12-08",
+      "ora": "16:00",
+      "casa": "Campobasso",
+      "ospite": "Spezia",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Arena",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-campobasso/e40aj#5832450",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/spezia.png"
+    },
+    {
+      "id": "5832451",
+      "data": "2026-12-08",
+      "ora": "16:30",
+      "casa": "Team Altamura",
+      "ospite": "Desenzano Calvina",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "Sky Sport Max",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/team-altamura-vs-desenzano-calvina/55rsmm#5832451",
+      "logo_casa": "logos/team-altamura.jpg",
+      "logo_ospite": "logos/desenzano-calvina.png"
     },
     {
       "id": "5720450",
@@ -608,6 +937,57 @@
       "logo_ospite": "logos/desenzano-calvina.png"
     },
     {
+      "id": "5720833",
+      "data": "2026-12-13",
+      "ora": "17:30",
+      "casa": "Spezia",
+      "ospite": "Nuova Monterosi",
+      "gol_casa": 3,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-nuova-monterosi/1ngyjt#5720833",
+      "logo_casa": "logos/spezia.png",
+      "logo_ospite": "logos/nuova-monterosi.png"
+    },
+    {
+      "id": "5720831",
+      "data": "2026-12-13",
+      "ora": "17:30",
+      "casa": "Ravenna",
+      "ospite": "Grosseto",
+      "gol_casa": 5,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-ravenna/anwaq#5720831",
+      "logo_casa": "logos/ravenna.png",
+      "logo_ospite": "logos/us-grosseto.png"
+    },
+    {
+      "id": "5720832",
+      "data": "2026-12-13",
+      "ora": "17:30",
+      "casa": "Reggiana",
+      "ospite": "Pescara",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-reggiana/9dahd#5720832",
+      "logo_casa": "logos/reggiana.png",
+      "logo_ospite": "logos/pescara.png"
+    },
+    {
       "id": "5720463",
       "data": "2026-12-19",
       "ora": "14:30",
@@ -640,6 +1020,41 @@
       "url": "https://www.livesoccertv.com/it/match/juventus-ii-vs-alcione/7fhpm0#5720455",
       "logo_casa": "logos/alcione.png",
       "logo_ospite": "logos/juventus-ii.png"
+    },
+    {
+      "id": "5720841",
+      "data": "2026-12-19",
+      "ora": "14:30",
+      "casa": "Pianese",
+      "ospite": "Spezia",
+      "gol_casa": 1,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-pianese/gfxvk#5720841",
+      "logo_casa": "logos/pianese.png",
+      "logo_ospite": "logos/spezia.png"
+    },
+    {
+      "id": "5720840",
+      "data": "2026-12-19",
+      "ora": "17:30",
+      "casa": "Pescara",
+      "ospite": "Latina",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV",
+        "Sky Sport Mix"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-latina/9fc6s#5720840",
+      "logo_casa": "logos/pescara.png",
+      "logo_ospite": "logos/latina.png"
     },
     {
       "id": "5720457",
@@ -896,6 +1311,22 @@
       "logo_ospite": "logos/salernitana.png"
     },
     {
+      "id": "5720852",
+      "data": "2027-01-02",
+      "ora": "14:30",
+      "casa": "Spezia",
+      "ospite": "Grosseto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-spezia/8rj58#5720852",
+      "logo_casa": "logos/spezia.png",
+      "logo_ospite": "logos/us-grosseto.png"
+    },
+    {
       "id": "5720470",
       "data": "2027-01-03",
       "ora": "12:30",
@@ -926,6 +1357,54 @@
       "url": "https://www.livesoccertv.com/it/match/lecco-vs-union-arzignanochiampo/1lqeq1#5720466",
       "logo_casa": "logos/union-arzignanochiampo.png",
       "logo_ospite": "logos/lecco.png"
+    },
+    {
+      "id": "5720465",
+      "data": "2027-01-03",
+      "ora": "14:30",
+      "casa": "AlbinoLeffe",
+      "ospite": "Giana Erminio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-giana-erminio/nquko#5720465",
+      "logo_casa": "logos/uc-albinoleffe.png",
+      "logo_ospite": "logos/giana-erminio.png"
+    },
+    {
+      "id": "5720469",
+      "data": "2027-01-03",
+      "ora": "14:30",
+      "casa": "Dolomiti Bellunesi",
+      "ospite": "Folgore Caratese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-dolomiti-bellunesi/45z0fn#5720469",
+      "logo_casa": "logos/dolomiti-bellunesi.png",
+      "logo_ospite": "logos/caratese.png"
+    },
+    {
+      "id": "5720847",
+      "data": "2027-01-03",
+      "ora": "14:30",
+      "casa": "Gubbio",
+      "ospite": "Nuova Monterosi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/gubbio-vs-nuova-monterosi/1ghi5h#5720847",
+      "logo_casa": "logos/gubbio.png",
+      "logo_ospite": "logos/nuova-monterosi.png"
     },
     {
       "id": "5720467",
@@ -1008,6 +1487,38 @@
       "logo_ospite": "logos/pro-vercelli.png"
     },
     {
+      "id": "5720851",
+      "data": "2027-01-03",
+      "ora": "17:30",
+      "casa": "Ravenna",
+      "ospite": "Reggiana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-ravenna/gap1z#5720851",
+      "logo_casa": "logos/ravenna.png",
+      "logo_ospite": "logos/reggiana.png"
+    },
+    {
+      "id": "5720854",
+      "data": "2027-01-04",
+      "ora": "20:30",
+      "casa": "Vis Pesaro",
+      "ospite": "Pescara",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-vis-pesaro/bims8#5720854",
+      "logo_casa": "logos/vis-pesaro.png",
+      "logo_ospite": "logos/pescara.png"
+    },
+    {
       "id": "5720477",
       "data": "2027-01-09",
       "ora": "14:30",
@@ -1056,6 +1567,22 @@
       "logo_ospite": "logos/athletic-carpi.png"
     },
     {
+      "id": "5720478",
+      "data": "2027-01-09",
+      "ora": "14:30",
+      "casa": "Folgore Caratese",
+      "ospite": "Novara",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-folgore-caratese/b5xk9#5720478",
+      "logo_casa": "logos/caratese.png",
+      "logo_ospite": "logos/novara.png"
+    },
+    {
       "id": "5720481",
       "data": "2027-01-09",
       "ora": "17:30",
@@ -1088,6 +1615,38 @@
       "logo_ospite": "logos/union-arzignanochiampo.png"
     },
     {
+      "id": "5720479",
+      "data": "2027-01-09",
+      "ora": "17:30",
+      "casa": "Giana Erminio",
+      "ospite": "Lumezzane",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-giana-erminio/vtdpi#5720479",
+      "logo_casa": "logos/giana-erminio.png",
+      "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5720855",
+      "data": "2027-01-09",
+      "ora": "17:30",
+      "casa": "Campobasso",
+      "ospite": "Spezia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-campobasso/e40aj#5720855",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/spezia.png"
+    },
+    {
       "id": "5720475",
       "data": "2027-01-10",
       "ora": "12:30",
@@ -1102,6 +1661,38 @@
       "url": "https://www.livesoccertv.com/it/match/alcione-vs-dolomiti-bellunesi/bca6pe#5720475",
       "logo_casa": "logos/alcione.png",
       "logo_ospite": "logos/dolomiti-bellunesi.png"
+    },
+    {
+      "id": "5720858",
+      "data": "2027-01-10",
+      "ora": "14:30",
+      "casa": "Latina",
+      "ospite": "Ravenna",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/latina-vs-ravenna/gde7q#5720858",
+      "logo_casa": "logos/latina.png",
+      "logo_ospite": "logos/ravenna.png"
+    },
+    {
+      "id": "5720857",
+      "data": "2027-01-10",
+      "ora": "14:30",
+      "casa": "Nuova Monterosi",
+      "ospite": "Atalanta II",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/nuova-monterosi-vs-atalanta-ii/7tndix#5720857",
+      "logo_casa": "logos/nuova-monterosi.png",
+      "logo_ospite": "logos/atalanta-ii.png"
     },
     {
       "id": "5720476",
@@ -1136,6 +1727,35 @@
       "logo_ospite": "logos/uc-albinoleffe.png"
     },
     {
+      "id": "5720861",
+      "data": "2027-01-10",
+      "ora": "17:30",
+      "casa": "Pescara",
+      "ospite": "Forlì",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-forli/bcx3v#5720861",
+      "logo_casa": "logos/pescara.png",
+      "logo_ospite": "logos/forli.png"
+    },
+    {
+      "id": "5851544",
+      "data": "2027-01-13",
+      "ora": "15:00",
+      "casa": "Athletic Carpi",
+      "ospite": "Potenza Calcio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [],
+      "url": "https://www.livesoccertv.com/it/match/potenza-calcio-vs-athletic-carpi/6y4s5i#5851544",
+      "logo_casa": "logos/athletic-carpi.png",
+      "logo_ospite": "logos/rossoblu-potenza.jpg"
+    },
+    {
       "id": "5720485",
       "data": "2027-01-16",
       "ora": "14:30",
@@ -1166,6 +1786,22 @@
       "url": "https://www.livesoccertv.com/it/match/pergolettese-vs-juventus-ii/1ylzp3#5720493",
       "logo_casa": "logos/pizzighettone.png",
       "logo_ospite": "logos/juventus-ii.png"
+    },
+    {
+      "id": "5720869",
+      "data": "2027-01-16",
+      "ora": "14:30",
+      "casa": "Pianese",
+      "ospite": "Nuova Monterosi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pianese-vs-nuova-monterosi/1sfbgf#5720869",
+      "logo_casa": "logos/pianese.png",
+      "logo_ospite": "logos/nuova-monterosi.png"
     },
     {
       "id": "5720494",
@@ -1200,6 +1836,22 @@
       "logo_ospite": "logos/renate.png"
     },
     {
+      "id": "5720871",
+      "data": "2027-01-16",
+      "ora": "17:30",
+      "casa": "Ravenna",
+      "ospite": "Pescara",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-ravenna/bduhq#5720871",
+      "logo_casa": "logos/ravenna.png",
+      "logo_ospite": "logos/pescara.png"
+    },
+    {
       "id": "5720487",
       "data": "2027-01-17",
       "ora": "12:30",
@@ -1216,6 +1868,22 @@
       "logo_ospite": null
     },
     {
+      "id": "5720488",
+      "data": "2027-01-17",
+      "ora": "12:30",
+      "casa": "Dolomiti Bellunesi",
+      "ospite": "Giana Erminio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/giana-erminio-vs-dolomiti-bellunesi/5ctxbw#5720488",
+      "logo_casa": "logos/dolomiti-bellunesi.png",
+      "logo_ospite": "logos/giana-erminio.png"
+    },
+    {
       "id": "5720491",
       "data": "2027-01-17",
       "ora": "14:30",
@@ -1230,6 +1898,22 @@
       "url": "https://www.livesoccertv.com/it/match/cittadella-vs-lumezzane/8n4lq#5720491",
       "logo_casa": "logos/lumezzane.png",
       "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720872",
+      "data": "2027-01-17",
+      "ora": "14:30",
+      "casa": "Spezia",
+      "ospite": "Sambenedettese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-sambenedettese/gi68p#5720872",
+      "logo_casa": "logos/spezia.png",
+      "logo_ospite": "logos/sambenedettese.png"
     },
     {
       "id": "5720490",
@@ -1264,6 +1948,22 @@
       "logo_ospite": "logos/pro-vercelli.png"
     },
     {
+      "id": "5720486",
+      "data": "2027-01-17",
+      "ora": "17:30",
+      "casa": "Athletic Carpi",
+      "ospite": "AlbinoLeffe",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-athletic-carpi/3hbcvl#5720486",
+      "logo_casa": "logos/athletic-carpi.png",
+      "logo_ospite": "logos/uc-albinoleffe.png"
+    },
+    {
       "id": "5720498",
       "data": "2027-01-23",
       "ora": "14:30",
@@ -1278,6 +1978,22 @@
       "url": "https://www.livesoccertv.com/it/match/cittadella-vs-athletic-carpi/3h57bo#5720498",
       "logo_casa": "logos/as-cittadella.png",
       "logo_ospite": "logos/athletic-carpi.png"
+    },
+    {
+      "id": "5720878",
+      "data": "2027-01-23",
+      "ora": "14:30",
+      "casa": "Livorno",
+      "ospite": "Spezia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-spezia/6jnd7#5720878",
+      "logo_casa": "logos/as-livorno-calcio.png",
+      "logo_ospite": "logos/spezia.png"
     },
     {
       "id": "5720503",
@@ -1328,6 +2044,22 @@
       "logo_ospite": "logos/lumezzane.png"
     },
     {
+      "id": "5720882",
+      "data": "2027-01-24",
+      "ora": "12:30",
+      "casa": "Reggiana",
+      "ospite": "Nuova Monterosi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-nuova-monterosi/1ncf1z#5720882",
+      "logo_casa": "logos/reggiana.png",
+      "logo_ospite": "logos/nuova-monterosi.png"
+    },
+    {
       "id": "5720501",
       "data": "2027-01-24",
       "ora": "14:30",
@@ -1360,6 +2092,38 @@
       "logo_ospite": "logos/novara.png"
     },
     {
+      "id": "5720495",
+      "data": "2027-01-24",
+      "ora": "14:30",
+      "casa": "AlbinoLeffe",
+      "ospite": "Dolomiti Bellunesi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-dolomiti-bellunesi/3hah7s#5720495",
+      "logo_casa": "logos/uc-albinoleffe.png",
+      "logo_ospite": "logos/dolomiti-bellunesi.png"
+    },
+    {
+      "id": "5720881",
+      "data": "2027-01-24",
+      "ora": "14:30",
+      "casa": "Pescara",
+      "ospite": "Atalanta II",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-atalanta-ii/43dn81#5720881",
+      "logo_casa": "logos/pescara.png",
+      "logo_ospite": "logos/atalanta-ii.png"
+    },
+    {
       "id": "5720500",
       "data": "2027-01-24",
       "ora": "17:30",
@@ -1390,6 +2154,22 @@
       "url": "https://www.livesoccertv.com/it/match/union-arzignanochiampo-vs-desenzano-calvina/4l83ld#5720499",
       "logo_casa": "logos/desenzano-calvina.png",
       "logo_ospite": "logos/union-arzignanochiampo.png"
+    },
+    {
+      "id": "5720880",
+      "data": "2027-01-24",
+      "ora": "17:30",
+      "casa": "Perugia",
+      "ospite": "Ravenna",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/perugia-vs-ravenna/gh20r#5720880",
+      "logo_casa": "logos/perugia.png",
+      "logo_ospite": "logos/ravenna.png"
     },
     {
       "id": "5861365",
@@ -1550,6 +2330,86 @@
       "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-pergolettese/iflcb#5720508",
       "logo_casa": "logos/caratese.png",
       "logo_ospite": "logos/pizzighettone.png"
+    },
+    {
+      "id": "5720511",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Novara",
+      "ospite": "Lumezzane",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/novara-vs-lumezzane/9c7jw#5720511",
+      "logo_casa": "logos/novara.png",
+      "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5720893",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Spezia",
+      "ospite": "Perugia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-perugia/e39qk#5720893",
+      "logo_casa": "logos/spezia.png",
+      "logo_ospite": "logos/perugia.png"
+    },
+    {
+      "id": "5720891",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Ravenna",
+      "ospite": "Ostia Mare Lidocalcio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/ravenna-vs-ostia-mare-lidocalcio/zoixj#5720891",
+      "logo_casa": "logos/ravenna.png",
+      "logo_ospite": "logos/ostia-mare-lidocalcio.jpg"
+    },
+    {
+      "id": "5720888",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Gubbio",
+      "ospite": "Pescara",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pescara-vs-gubbio/6rql7#5720888",
+      "logo_casa": "logos/gubbio.png",
+      "logo_ospite": "logos/pescara.png"
+    },
+    {
+      "id": "5720889",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Nuova Monterosi",
+      "ospite": "Latina",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/latina-vs-nuova-monterosi/1nhkd2#5720889",
+      "logo_casa": "logos/nuova-monterosi.png",
+      "logo_ospite": "logos/latina.png"
     }
   ]
 }
