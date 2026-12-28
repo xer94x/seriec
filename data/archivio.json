@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T16:01:41+00:00",
+  "aggiornato": "2026-12-28T17:01:52+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -516,7 +516,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/audace-cerignola-vs-inter-ii/e1b79f#5833359",
-      "logo_casa": "logos/audace-cerignola.jpg"
+      "logo_casa": "logos/audace-cerignola.jpg",
+      "logo_ospite": "logos/internazionale-ii.png"
     },
     {
       "id": "5833358",
@@ -810,7 +811,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/barletta-vs-inter-ii/8uxb96#5721186",
-      "logo_casa": "logos/barletta.png"
+      "logo_casa": "logos/barletta.png",
+      "logo_ospite": "logos/internazionale-ii.png"
     },
     {
       "id": "5720428",
@@ -1208,7 +1210,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-inter-ii/7q61nr#5721200",
-      "logo_ospite": "logos/as-bari.png"
+      "logo_ospite": "logos/as-bari.png",
+      "logo_casa": "logos/internazionale-ii.png"
     },
     {
       "id": "5720816",
@@ -1765,7 +1768,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/cavese-vs-inter-ii/awdgpv#5721208",
-      "logo_casa": "logos/pro-cavese.png"
+      "logo_casa": "logos/pro-cavese.png",
+      "logo_ospite": "logos/internazionale-ii.png"
     },
     {
       "id": "5720452",
@@ -2493,7 +2497,8 @@
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/casarano-vs-inter-ii/97gj8v#5721221",
-      "logo_ospite": "logos/virtus-casarano.png"
+      "logo_ospite": "logos/virtus-casarano.png",
+      "logo_casa": "logos/internazionale-ii.png"
     },
     {
       "id": "5720456",
