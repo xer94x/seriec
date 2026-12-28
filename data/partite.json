@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T14:17:14+00:00",
+  "aggiornato": "2026-12-28T14:19:03+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -35,6 +35,23 @@
       "url": "https://www.livesoccertv.com/it/match/treviso-vs-pergolettese/g6w8e#5720424",
       "logo_casa": "logos/treviso.png",
       "logo_ospite": "logos/pizzighettone.png"
+    },
+    {
+      "id": "5720804",
+      "data": "2026-11-21",
+      "ora": "14:30",
+      "casa": "Vado",
+      "ospite": "Latina",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/latina-vs-vado/vz5cw#5720804",
+      "logo_casa": "logos/vado.png",
+      "logo_ospite": "logos/latina.png"
     },
     {
       "id": "5720419",
@@ -157,6 +174,40 @@
       "logo_ospite": "logos/ravenna.png"
     },
     {
+      "id": "5720803",
+      "data": "2026-11-22",
+      "ora": "14:30",
+      "casa": "Sassari Torres",
+      "ospite": "Spezia",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/spezia-vs-sassari-torres/199b8j#5720803",
+      "logo_casa": "logos/sassari-torres.png",
+      "logo_ospite": "logos/spezia.png"
+    },
+    {
+      "id": "5720800",
+      "data": "2026-11-22",
+      "ora": "14:30",
+      "casa": "Pianese",
+      "ospite": "Gubbio",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/gubbio-vs-pianese/cvg3w#5720800",
+      "logo_casa": "logos/pianese.png",
+      "logo_ospite": "logos/gubbio.png"
+    },
+    {
       "id": "5720417",
       "data": "2026-11-22",
       "ora": "17:30",
@@ -189,6 +240,41 @@
       "url": "https://www.livesoccertv.com/it/match/dolomiti-bellunesi-vs-athletic-carpi/bcckfp#5720418",
       "logo_casa": "logos/dolomiti-bellunesi.png",
       "logo_ospite": "logos/athletic-carpi.png"
+    },
+    {
+      "id": "5720796",
+      "data": "2026-11-22",
+      "ora": "17:30",
+      "casa": "Forlì",
+      "ospite": "Reggiana",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-forli/g9l3v#5720796",
+      "logo_casa": "logos/forli.png",
+      "logo_ospite": "logos/reggiana.png"
+    },
+    {
+      "id": "5720802",
+      "data": "2026-11-22",
+      "ora": "17:30",
+      "casa": "Sambenedettese",
+      "ospite": "Perugia",
+      "gol_casa": 1,
+      "gol_ospite": 4,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Max",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/perugia-vs-sambenedettese/gm63v#5720802",
+      "logo_casa": "logos/sambenedettese.png",
+      "logo_ospite": "logos/perugia.png"
     },
     {
       "id": "5720797",
@@ -226,6 +312,24 @@
       "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-lecco/dzqk7#5720421",
       "logo_casa": "logos/lecco.png",
       "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5833358",
+      "data": "2026-11-25",
+      "ora": "18:00",
+      "casa": "Atalanta II",
+      "ospite": "Pineto",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "Sky Sport Max",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pineto-vs-atalanta-ii/7tm226#5833358",
+      "logo_casa": "logos/atalanta-ii.png",
+      "logo_ospite": "logos/pineto.jpg"
     },
     {
       "id": "5720427",
@@ -295,6 +399,23 @@
       "url": "https://www.livesoccertv.com/it/match/campobasso-vs-nuova-monterosi/1nq228#5720807",
       "logo_casa": "logos/nuova-monterosi.png",
       "logo_ospite": "logos/campobasso.png"
+    },
+    {
+      "id": "5720806",
+      "data": "2026-11-28",
+      "ora": "14:30",
+      "casa": "Gubbio",
+      "ospite": "Vado",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/gubbio-vs-vado/qwgcn#5720806",
+      "logo_casa": "logos/gubbio.png",
+      "logo_ospite": "logos/vado.png"
     },
     {
       "id": "5720432",
@@ -435,6 +556,23 @@
       "logo_ospite": "logos/sassari-torres.png"
     },
     {
+      "id": "5720809",
+      "data": "2026-11-29",
+      "ora": "14:30",
+      "casa": "Perugia",
+      "ospite": "Livorno",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-perugia/6m62h#5720809",
+      "logo_casa": "logos/perugia.png",
+      "logo_ospite": "logos/as-livorno-calcio.png"
+    },
+    {
       "id": "5720425",
       "data": "2026-11-29",
       "ora": "17:30",
@@ -469,6 +607,60 @@
       "logo_ospite": "logos/caratese.png"
     },
     {
+      "id": "5720805",
+      "data": "2026-11-29",
+      "ora": "17:30",
+      "casa": "Atalanta II",
+      "ospite": "Forlì",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/forli-vs-atalanta-ii/4rxhes#5720805",
+      "logo_casa": "logos/atalanta-ii.png",
+      "logo_ospite": "logos/forli.png"
+    },
+    {
+      "id": "5720808",
+      "data": "2026-11-30",
+      "ora": "20:30",
+      "casa": "Latina",
+      "ospite": "Grosseto",
+      "gol_casa": 4,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Calcio",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-latina/8rrir#5720808",
+      "logo_casa": "logos/latina.png",
+      "logo_ospite": "logos/us-grosseto.png"
+    },
+    {
+      "id": "5720812",
+      "data": "2026-11-30",
+      "ora": "20:45",
+      "casa": "Reggiana",
+      "ospite": "Ostia Mare Lidocalcio",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 251",
+        "RAI Sport 1",
+        "SKY Go Italia",
+        "RaiPlay",
+        "Sky Sport Uno"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-ostia-mare-lidocalcio/w1dds#5720812",
+      "logo_casa": "logos/reggiana.png",
+      "logo_ospite": "logos/ostia-mare-lidocalcio.jpg"
+    },
+    {
       "id": "5720442",
       "data": "2026-12-04",
       "ora": "20:30",
@@ -485,6 +677,24 @@
       "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-pro-vercelli/dtfs6#5720442",
       "logo_casa": "logos/pro-vercelli.png",
       "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5720818",
+      "data": "2026-12-04",
+      "ora": "20:30",
+      "casa": "Livorno",
+      "ospite": "Vis Pesaro",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 251",
+        "SKY Go Italia",
+        "Sky Sport Uno",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-vis-pesaro/8b8x8#5720818",
+      "logo_casa": "logos/as-livorno-calcio.png",
+      "logo_ospite": "logos/vis-pesaro.png"
     },
     {
       "id": "5720438",
@@ -555,6 +765,23 @@
       "logo_ospite": "logos/pescara.png"
     },
     {
+      "id": "5720823",
+      "data": "2026-12-05",
+      "ora": "14:30",
+      "casa": "Sassari Torres",
+      "ospite": "Gubbio",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/gubbio-vs-sassari-torres/136ydb#5720823",
+      "logo_casa": "logos/sassari-torres.png",
+      "logo_ospite": "logos/gubbio.png"
+    },
+    {
       "id": "5720816",
       "data": "2026-12-05",
       "ora": "17:30",
@@ -573,6 +800,23 @@
       "logo_ospite": "logos/spezia.png"
     },
     {
+      "id": "5720820",
+      "data": "2026-12-05",
+      "ora": "17:30",
+      "casa": "Perugia",
+      "ospite": "Latina",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/latina-vs-perugia/e3kct#5720820",
+      "logo_casa": "logos/perugia.png",
+      "logo_ospite": "logos/latina.png"
+    },
+    {
       "id": "5720444",
       "data": "2026-12-06",
       "ora": "12:30",
@@ -589,6 +833,24 @@
       "url": "https://www.livesoccertv.com/it/match/treviso-vs-union-arzignanochiampo/1ll1fs#5720444",
       "logo_casa": "logos/treviso.png",
       "logo_ospite": "logos/union-arzignanochiampo.png"
+    },
+    {
+      "id": "5720821",
+      "data": "2026-12-06",
+      "ora": "12:30",
+      "casa": "Pianese",
+      "ospite": "Reggiana",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 258",
+        "SKY Go Italia",
+        "Sky Sport Arena",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-pianese/gdjy8#5720821",
+      "logo_casa": "logos/pianese.png",
+      "logo_ospite": "logos/reggiana.png"
     },
     {
       "id": "5720436",
@@ -710,6 +972,41 @@
       "logo_ospite": "logos/nuova-monterosi.png"
     },
     {
+      "id": "5720817",
+      "data": "2026-12-06",
+      "ora": "17:30",
+      "casa": "Grosseto",
+      "ospite": "Atalanta II",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "Sky Sport Max",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-atalanta-ii/40r63r#5720817",
+      "logo_casa": "logos/us-grosseto.png",
+      "logo_ospite": "logos/atalanta-ii.png"
+    },
+    {
+      "id": "5720819",
+      "data": "2026-12-06",
+      "ora": "17:30",
+      "casa": "Ostia Mare Lidocalcio",
+      "ospite": "Pineto",
+      "gol_casa": 0,
+      "gol_ospite": 2,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/ostia-mare-lidocalcio-vs-pineto/2kwlld#5720819",
+      "logo_casa": "logos/ostia-mare-lidocalcio.jpg",
+      "logo_ospite": "logos/pineto.jpg"
+    },
+    {
       "id": "5832448",
       "data": "2026-12-08",
       "ora": "15:00",
@@ -781,6 +1078,57 @@
       "logo_ospite": "logos/treviso.png"
     },
     {
+      "id": "5720830",
+      "data": "2026-12-12",
+      "ora": "14:30",
+      "casa": "Pineto",
+      "ospite": "Sassari Torres",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sassari-torres-vs-pineto/36fwgd#5720830",
+      "logo_casa": "logos/pineto.jpg",
+      "logo_ospite": "logos/sassari-torres.png"
+    },
+    {
+      "id": "5720825",
+      "data": "2026-12-12",
+      "ora": "14:30",
+      "casa": "Atalanta II",
+      "ospite": "Pianese",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pianese-vs-atalanta-ii/4sad80#5720825",
+      "logo_casa": "logos/atalanta-ii.png",
+      "logo_ospite": "logos/pianese.png"
+    },
+    {
+      "id": "5720826",
+      "data": "2026-12-12",
+      "ora": "14:30",
+      "casa": "Forlì",
+      "ospite": "Perugia",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/perugia-vs-forli/gfxuv#5720826",
+      "logo_casa": "logos/forli.png",
+      "logo_ospite": "logos/perugia.png"
+    },
+    {
       "id": "5720452",
       "data": "2026-12-12",
       "ora": "17:30",
@@ -830,6 +1178,23 @@
       "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-renate/dzaou#5720454",
       "logo_casa": "logos/renate.png",
       "logo_ospite": "logos/pro-vercelli.png"
+    },
+    {
+      "id": "5720829",
+      "data": "2026-12-12",
+      "ora": "17:30",
+      "casa": "Ostia Mare Lidocalcio",
+      "ospite": "Campobasso",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/campobasso-vs-ostia-mare-lidocalcio/wbecs#5720829",
+      "logo_casa": "logos/ostia-mare-lidocalcio.jpg",
+      "logo_ospite": "logos/campobasso.png"
     },
     {
       "id": "5720447",
@@ -988,6 +1353,59 @@
       "logo_ospite": "logos/pescara.png"
     },
     {
+      "id": "5720834",
+      "data": "2026-12-13",
+      "ora": "17:30",
+      "casa": "Vis Pesaro",
+      "ospite": "Vado",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/vis-pesaro-vs-vado/zqmys#5720834",
+      "logo_casa": "logos/vis-pesaro.png",
+      "logo_ospite": "logos/vado.png"
+    },
+    {
+      "id": "5720828",
+      "data": "2026-12-14",
+      "ora": "20:45",
+      "casa": "Latina",
+      "ospite": "Livorno",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "canali": [
+        "RAI Sport 1",
+        "Sky Sport 252",
+        "SKY Go Italia",
+        "RaiPlay",
+        "Sky Sport Max"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-latina/6juls#5720828",
+      "logo_casa": "logos/latina.png",
+      "logo_ospite": "logos/as-livorno-calcio.png"
+    },
+    {
+      "id": "5720836",
+      "data": "2026-12-18",
+      "ora": "20:30",
+      "casa": "Grosseto",
+      "ospite": "Forlì",
+      "gol_casa": 2,
+      "gol_ospite": 3,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-forli/amzzk#5720836",
+      "logo_casa": "logos/us-grosseto.png",
+      "logo_ospite": "logos/forli.png"
+    },
+    {
       "id": "5720463",
       "data": "2026-12-19",
       "ora": "14:30",
@@ -1039,6 +1457,23 @@
       "logo_ospite": "logos/spezia.png"
     },
     {
+      "id": "5720843",
+      "data": "2026-12-19",
+      "ora": "14:30",
+      "casa": "Sassari Torres",
+      "ospite": "Vis Pesaro",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/vis-pesaro-vs-sassari-torres/1dqccs#5720843",
+      "logo_casa": "logos/sassari-torres.png",
+      "logo_ospite": "logos/vis-pesaro.png"
+    },
+    {
       "id": "5720840",
       "data": "2026-12-19",
       "ora": "17:30",
@@ -1055,6 +1490,57 @@
       "url": "https://www.livesoccertv.com/it/match/pescara-vs-latina/9fc6s#5720840",
       "logo_casa": "logos/pescara.png",
       "logo_ospite": "logos/latina.png"
+    },
+    {
+      "id": "5720835",
+      "data": "2026-12-19",
+      "ora": "17:30",
+      "casa": "Campobasso",
+      "ospite": "Reggiana",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-campobasso/e1sp4#5720835",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/reggiana.png"
+    },
+    {
+      "id": "5720844",
+      "data": "2026-12-19",
+      "ora": "17:30",
+      "casa": "Vado",
+      "ospite": "Pineto",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 256",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/vado-vs-pineto/2kmdud#5720844",
+      "logo_casa": "logos/vado.png",
+      "logo_ospite": "logos/pineto.jpg"
+    },
+    {
+      "id": "5720838",
+      "data": "2026-12-19",
+      "ora": "17:30",
+      "casa": "Livorno",
+      "ospite": "Gubbio",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "canali": [
+        "Sky Sport 254",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-gubbio/4dgo7#5720838",
+      "logo_casa": "logos/as-livorno-calcio.png",
+      "logo_ospite": "logos/gubbio.png"
     },
     {
       "id": "5720457",
@@ -1159,6 +1645,23 @@
       "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-pro-vercelli/8p7k3#5720462",
       "logo_casa": "logos/pro-vercelli.png",
       "logo_ospite": "logos/uc-albinoleffe.png"
+    },
+    {
+      "id": "5720839",
+      "data": "2026-12-20",
+      "ora": "14:30",
+      "casa": "Perugia",
+      "ospite": "Atalanta II",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/perugia-vs-atalanta-ii/4kh0ho#5720839",
+      "logo_casa": "logos/perugia.png",
+      "logo_ospite": "logos/atalanta-ii.png"
     },
     {
       "id": "5721220",
@@ -1327,6 +1830,22 @@
       "logo_ospite": "logos/us-grosseto.png"
     },
     {
+      "id": "5720850",
+      "data": "2027-01-02",
+      "ora": "17:30",
+      "casa": "Pineto",
+      "ospite": "Latina",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/latina-vs-pineto/1ngyjr#5720850",
+      "logo_casa": "logos/pineto.jpg",
+      "logo_ospite": "logos/latina.png"
+    },
+    {
       "id": "5720470",
       "data": "2027-01-03",
       "ora": "12:30",
@@ -1405,6 +1924,22 @@
       "url": "https://www.livesoccertv.com/it/match/gubbio-vs-nuova-monterosi/1ghi5h#5720847",
       "logo_casa": "logos/gubbio.png",
       "logo_ospite": "logos/nuova-monterosi.png"
+    },
+    {
+      "id": "5720845",
+      "data": "2027-01-03",
+      "ora": "14:30",
+      "casa": "Atalanta II",
+      "ospite": "Vado",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/vado-vs-atalanta-ii/60t4aj#5720845",
+      "logo_casa": "logos/atalanta-ii.png",
+      "logo_ospite": "logos/vado.png"
     },
     {
       "id": "5720467",
@@ -1517,6 +2052,22 @@
       "url": "https://www.livesoccertv.com/it/match/pescara-vs-vis-pesaro/bims8#5720854",
       "logo_casa": "logos/vis-pesaro.png",
       "logo_ospite": "logos/pescara.png"
+    },
+    {
+      "id": "5720848",
+      "data": "2027-01-04",
+      "ora": "20:30",
+      "casa": "Ostia Mare Lidocalcio",
+      "ospite": "Perugia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/perugia-vs-ostia-mare-lidocalcio/waa64#5720848",
+      "logo_casa": "logos/ostia-mare-lidocalcio.jpg",
+      "logo_ospite": "logos/perugia.png"
     },
     {
       "id": "5720477",
@@ -1647,6 +2198,22 @@
       "logo_ospite": "logos/spezia.png"
     },
     {
+      "id": "5720864",
+      "data": "2027-01-09",
+      "ora": "17:30",
+      "casa": "Vado",
+      "ospite": "Pianese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pianese-vs-vado/zmex1#5720864",
+      "logo_casa": "logos/vado.png",
+      "logo_ospite": "logos/pianese.png"
+    },
+    {
       "id": "5720475",
       "data": "2027-01-10",
       "ora": "12:30",
@@ -1661,6 +2228,22 @@
       "url": "https://www.livesoccertv.com/it/match/alcione-vs-dolomiti-bellunesi/bca6pe#5720475",
       "logo_casa": "logos/alcione.png",
       "logo_ospite": "logos/dolomiti-bellunesi.png"
+    },
+    {
+      "id": "5720863",
+      "data": "2027-01-10",
+      "ora": "12:30",
+      "casa": "Sambenedettese",
+      "ospite": "Sassari Torres",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sambenedettese-vs-sassari-torres/1dp8gy#5720863",
+      "logo_casa": "logos/sambenedettese.png",
+      "logo_ospite": "logos/sassari-torres.png"
     },
     {
       "id": "5720858",
@@ -1693,6 +2276,38 @@
       "url": "https://www.livesoccertv.com/it/match/nuova-monterosi-vs-atalanta-ii/7tndix#5720857",
       "logo_casa": "logos/nuova-monterosi.png",
       "logo_ospite": "logos/atalanta-ii.png"
+    },
+    {
+      "id": "5720859",
+      "data": "2027-01-10",
+      "ora": "14:30",
+      "casa": "Livorno",
+      "ospite": "Pineto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-pineto/16mktv#5720859",
+      "logo_casa": "logos/as-livorno-calcio.png",
+      "logo_ospite": "logos/pineto.jpg"
+    },
+    {
+      "id": "5720860",
+      "data": "2027-01-10",
+      "ora": "14:30",
+      "casa": "Perugia",
+      "ospite": "Vis Pesaro",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/perugia-vs-vis-pesaro/gmt69#5720860",
+      "logo_casa": "logos/perugia.png",
+      "logo_ospite": "logos/vis-pesaro.png"
     },
     {
       "id": "5720476",
@@ -1743,6 +2358,38 @@
       "logo_ospite": "logos/forli.png"
     },
     {
+      "id": "5720862",
+      "data": "2027-01-10",
+      "ora": "17:30",
+      "casa": "Reggiana",
+      "ospite": "Gubbio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/gubbio-vs-reggiana/anr8k#5720862",
+      "logo_casa": "logos/reggiana.png",
+      "logo_ospite": "logos/gubbio.png"
+    },
+    {
+      "id": "5720856",
+      "data": "2027-01-11",
+      "ora": "20:30",
+      "casa": "Grosseto",
+      "ospite": "Ostia Mare Lidocalcio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-ostia-mare-lidocalcio/nwer5#5720856",
+      "logo_casa": "logos/us-grosseto.png",
+      "logo_ospite": "logos/ostia-mare-lidocalcio.jpg"
+    },
+    {
       "id": "5851544",
       "data": "2027-01-13",
       "ora": "15:00",
@@ -1754,6 +2401,35 @@
       "url": "https://www.livesoccertv.com/it/match/potenza-calcio-vs-athletic-carpi/6y4s5i#5851544",
       "logo_casa": "logos/athletic-carpi.png",
       "logo_ospite": "logos/rossoblu-potenza.jpg"
+    },
+    {
+      "id": "5851542",
+      "data": "2027-01-13",
+      "ora": "18:00",
+      "casa": "Campobasso",
+      "ospite": "Team Altamura",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [],
+      "url": "https://www.livesoccertv.com/it/match/campobasso-vs-team-altamura/1y6idp#5851542",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/team-altamura.jpg"
+    },
+    {
+      "id": "5720874",
+      "data": "2027-01-15",
+      "ora": "20:30",
+      "casa": "Vado",
+      "ospite": "Reggiana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-vado/vvdj1#5720874",
+      "logo_casa": "logos/vado.png",
+      "logo_ospite": "logos/reggiana.png"
     },
     {
       "id": "5720485",
@@ -1804,6 +2480,22 @@
       "logo_ospite": "logos/nuova-monterosi.png"
     },
     {
+      "id": "5720865",
+      "data": "2027-01-16",
+      "ora": "14:30",
+      "casa": "Atalanta II",
+      "ospite": "Livorno",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-atalanta-ii/3r8o51#5720865",
+      "logo_casa": "logos/atalanta-ii.png",
+      "logo_ospite": "logos/as-livorno-calcio.png"
+    },
+    {
       "id": "5720494",
       "data": "2027-01-16",
       "ora": "17:30",
@@ -1850,6 +2542,22 @@
       "url": "https://www.livesoccertv.com/it/match/pescara-vs-ravenna/bduhq#5720871",
       "logo_casa": "logos/ravenna.png",
       "logo_ospite": "logos/pescara.png"
+    },
+    {
+      "id": "5720870",
+      "data": "2027-01-16",
+      "ora": "17:30",
+      "casa": "Pineto",
+      "ospite": "Perugia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/perugia-vs-pineto/1nnxku#5720870",
+      "logo_casa": "logos/pineto.jpg",
+      "logo_ospite": "logos/perugia.png"
     },
     {
       "id": "5720487",
@@ -1916,6 +2624,54 @@
       "logo_ospite": "logos/sambenedettese.png"
     },
     {
+      "id": "5720866",
+      "data": "2027-01-17",
+      "ora": "14:30",
+      "casa": "Forlì",
+      "ospite": "Latina",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/latina-vs-forli/gca6b#5720866",
+      "logo_casa": "logos/forli.png",
+      "logo_ospite": "logos/latina.png"
+    },
+    {
+      "id": "5720873",
+      "data": "2027-01-17",
+      "ora": "14:30",
+      "casa": "Sassari Torres",
+      "ospite": "Grosseto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-sassari-torres/zdk9k#5720873",
+      "logo_casa": "logos/sassari-torres.png",
+      "logo_ospite": "logos/us-grosseto.png"
+    },
+    {
+      "id": "5720867",
+      "data": "2027-01-17",
+      "ora": "14:30",
+      "casa": "Gubbio",
+      "ospite": "Campobasso",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/gubbio-vs-campobasso/atjtb#5720867",
+      "logo_casa": "logos/gubbio.png",
+      "logo_ospite": "logos/campobasso.png"
+    },
+    {
       "id": "5720490",
       "data": "2027-01-17",
       "ora": "17:30",
@@ -1964,6 +2720,22 @@
       "logo_ospite": "logos/uc-albinoleffe.png"
     },
     {
+      "id": "5720883",
+      "data": "2027-01-22",
+      "ora": "20:30",
+      "casa": "Sambenedettese",
+      "ospite": "Pineto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sambenedettese-vs-pineto/1sj3pv#5720883",
+      "logo_casa": "logos/sambenedettese.png",
+      "logo_ospite": "logos/pineto.jpg"
+    },
+    {
       "id": "5720498",
       "data": "2027-01-23",
       "ora": "14:30",
@@ -1994,6 +2766,38 @@
       "url": "https://www.livesoccertv.com/it/match/livorno-vs-spezia/6jnd7#5720878",
       "logo_casa": "logos/as-livorno-calcio.png",
       "logo_ospite": "logos/spezia.png"
+    },
+    {
+      "id": "5720884",
+      "data": "2027-01-23",
+      "ora": "14:30",
+      "casa": "Vis Pesaro",
+      "ospite": "Forlì",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/forli-vs-vis-pesaro/j27pz#5720884",
+      "logo_casa": "logos/vis-pesaro.png",
+      "logo_ospite": "logos/forli.png"
+    },
+    {
+      "id": "5720875",
+      "data": "2027-01-23",
+      "ora": "14:30",
+      "casa": "Campobasso",
+      "ospite": "Vado",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/campobasso-vs-vado/w5dka#5720875",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/vado.png"
     },
     {
       "id": "5720503",
@@ -2042,6 +2846,22 @@
       "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-renate/dypjo#5720504",
       "logo_casa": "logos/renate.png",
       "logo_ospite": "logos/lumezzane.png"
+    },
+    {
+      "id": "5720877",
+      "data": "2027-01-23",
+      "ora": "17:30",
+      "casa": "Latina",
+      "ospite": "Gubbio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/gubbio-vs-latina/apxul#5720877",
+      "logo_casa": "logos/latina.png",
+      "logo_ospite": "logos/gubbio.png"
     },
     {
       "id": "5720882",
@@ -2124,6 +2944,22 @@
       "logo_ospite": "logos/atalanta-ii.png"
     },
     {
+      "id": "5720879",
+      "data": "2027-01-24",
+      "ora": "14:30",
+      "casa": "Ostia Mare Lidocalcio",
+      "ospite": "Sassari Torres",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/ostia-mare-lidocalcio-vs-sassari-torres/22x2ay#5720879",
+      "logo_casa": "logos/ostia-mare-lidocalcio.jpg",
+      "logo_ospite": "logos/sassari-torres.png"
+    },
+    {
       "id": "5720500",
       "data": "2027-01-24",
       "ora": "17:30",
@@ -2170,6 +3006,22 @@
       "url": "https://www.livesoccertv.com/it/match/perugia-vs-ravenna/gh20r#5720880",
       "logo_casa": "logos/perugia.png",
       "logo_ospite": "logos/ravenna.png"
+    },
+    {
+      "id": "5720876",
+      "data": "2027-01-24",
+      "ora": "17:30",
+      "casa": "Grosseto",
+      "ospite": "Pianese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-pianese/aq7jz#5720876",
+      "logo_casa": "logos/us-grosseto.png",
+      "logo_ospite": "logos/pianese.png"
     },
     {
       "id": "5861365",
@@ -2410,6 +3262,102 @@
       "url": "https://www.livesoccertv.com/it/match/latina-vs-nuova-monterosi/1nhkd2#5720889",
       "logo_casa": "logos/nuova-monterosi.png",
       "logo_ospite": "logos/latina.png"
+    },
+    {
+      "id": "5720890",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Pianese",
+      "ospite": "Sassari Torres",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pianese-vs-sassari-torres/1dlcz1#5720890",
+      "logo_casa": "logos/pianese.png",
+      "logo_ospite": "logos/sassari-torres.png"
+    },
+    {
+      "id": "5720885",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Atalanta II",
+      "ospite": "Sambenedettese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sambenedettese-vs-atalanta-ii/4shl61#5720885",
+      "logo_casa": "logos/atalanta-ii.png",
+      "logo_ospite": "logos/sambenedettese.png"
+    },
+    {
+      "id": "5720892",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Reggiana",
+      "ospite": "Vis Pesaro",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-vis-pesaro/ggf3h#5720892",
+      "logo_casa": "logos/reggiana.png",
+      "logo_ospite": "logos/vis-pesaro.png"
+    },
+    {
+      "id": "5720887",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Forlì",
+      "ospite": "Pineto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/forli-vs-pineto/1s6t9m#5720887",
+      "logo_casa": "logos/forli.png",
+      "logo_ospite": "logos/pineto.jpg"
+    },
+    {
+      "id": "5720886",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Campobasso",
+      "ospite": "Grosseto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-campobasso/8v13t#5720886",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/us-grosseto.png"
+    },
+    {
+      "id": "5720894",
+      "data": "2027-01-31",
+      "ora": "15:00",
+      "casa": "Vado",
+      "ospite": "Livorno",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-vado/jzy8s#5720894",
+      "logo_casa": "logos/vado.png",
+      "logo_ospite": "logos/as-livorno-calcio.png"
     }
   ]
 }
