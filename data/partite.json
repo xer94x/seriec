@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T19:01:49+00:00",
+  "aggiornato": "2026-12-31T01:01:52+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2685,6 +2685,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 255",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2701,6 +2702,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 253",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2717,6 +2719,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 256",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2733,6 +2736,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 254",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2749,6 +2753,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 252",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2797,7 +2802,9 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 252",
         "SKY Go Italia",
+        "Sky Sport Calcio",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/monopoli-vs-team-altamura/2y4hg8#5721231",
@@ -2813,6 +2820,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 253",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2829,6 +2837,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 254",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2861,7 +2870,9 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 257",
         "SKY Go Italia",
+        "Sky Sport Calcio",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-cavese/kavue#5721227",
@@ -2877,7 +2888,9 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 258",
         "SKY Go Italia",
+        "Sky Sport Arena",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/crotone-vs-foggia/8oedr#5721229",
