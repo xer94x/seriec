@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T02:01:50+00:00",
+  "aggiornato": "2026-12-31T03:01:52+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2770,6 +2770,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 251",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2925,6 +2926,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 255",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2941,6 +2943,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 256",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2957,7 +2960,9 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 252",
         "SKY Go Italia",
+        "Sky Sport Arena",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/gubbio-vs-nuova-monterosi/1ghi5h#5720847",
@@ -3091,7 +3096,9 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 252",
         "SKY Go Italia",
+        "Sky Sport Max",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/reggiana-vs-ravenna/gap1z#5720851",
