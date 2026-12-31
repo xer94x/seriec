@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T01:01:52+00:00",
+  "aggiornato": "2026-12-31T02:01:50+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2854,7 +2854,9 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 259",
         "SKY Go Italia",
+        "Sky Sport Max",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/lumezzane-vs-ospitaletto/7fhvtr#5720470",
@@ -2906,6 +2908,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 254",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -3002,7 +3005,9 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 251",
         "SKY Go Italia",
+        "Sky Sport Arena",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/athletic-carpi-vs-union-brescia/iwyu3e#5720467",
@@ -3018,6 +3023,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 254",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -3034,6 +3040,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 253",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -3050,6 +3057,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 256",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -3066,6 +3074,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 255",
         "SKY Go Italia",
         "NOW TV"
       ],
