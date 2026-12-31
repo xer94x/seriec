@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T03:01:52+00:00",
+  "aggiornato": "2026-12-31T04:02:12+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2787,6 +2787,7 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 255",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -2978,7 +2979,9 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "Sky Sport 253",
         "SKY Go Italia",
+        "Sky Sport Max",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/vado-vs-atalanta-ii/60t4aj#5720845",
@@ -4652,6 +4655,22 @@
       "logo_ospite": "logos/trento.png"
     },
     {
+      "id": "5720892",
+      "data": "2027-01-29",
+      "ora": "20:30",
+      "casa": "Reggiana",
+      "ospite": "Vis Pesaro",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-vis-pesaro/ggf3h#5720892",
+      "logo_casa": "logos/reggiana.png",
+      "logo_ospite": "logos/vis-pesaro.png"
+    },
+    {
       "id": "5720514",
       "data": "2027-01-31",
       "ora": "15:00",
@@ -4906,22 +4925,6 @@
       "url": "https://www.livesoccertv.com/it/match/sambenedettese-vs-atalanta-ii/4shl61#5720885",
       "logo_casa": "logos/atalanta-ii.png",
       "logo_ospite": "logos/sambenedettese.png"
-    },
-    {
-      "id": "5720892",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Reggiana",
-      "ospite": "Vis Pesaro",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/reggiana-vs-vis-pesaro/ggf3h#5720892",
-      "logo_casa": "logos/reggiana.png",
-      "logo_ospite": "logos/vis-pesaro.png"
     },
     {
       "id": "5720887",
