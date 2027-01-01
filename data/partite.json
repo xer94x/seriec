@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T07:01:41+00:00",
+  "aggiornato": "2027-01-01T08:01:40+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -4771,6 +4771,22 @@
       "logo_ospite": "logos/pro-cavese.png"
     },
     {
+      "id": "5720505",
+      "data": "2027-01-30",
+      "ora": "14:30",
+      "casa": "Alcione",
+      "ospite": "Pro Vercelli",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-alcione/3z3r8u#5720505",
+      "logo_casa": "logos/alcione.png",
+      "logo_ospite": "logos/pro-vercelli.png"
+    },
+    {
       "id": "5720508",
       "data": "2027-01-30",
       "ora": "17:30",
@@ -4945,22 +4961,6 @@
       "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-union-arzignanochiampo/1ab35a#5720506",
       "logo_casa": "logos/union-arzignanochiampo.png",
       "logo_ospite": "logos/uc-albinoleffe.png"
-    },
-    {
-      "id": "5720505",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Alcione",
-      "ospite": "Pro Vercelli",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/pro-vercelli-vs-alcione/3z3r8u#5720505",
-      "logo_casa": "logos/alcione.png",
-      "logo_ospite": "logos/pro-vercelli.png"
     },
     {
       "id": "5720511",
