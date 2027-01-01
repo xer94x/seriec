@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T04:01:47+00:00",
+  "aggiornato": "2027-01-01T05:01:44+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -4723,6 +4723,22 @@
       "logo_ospite": "logos/renate.png"
     },
     {
+      "id": "5720890",
+      "data": "2027-01-30",
+      "ora": "14:30",
+      "casa": "Pianese",
+      "ospite": "Sassari Torres",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pianese-vs-sassari-torres/1dlcz1#5720890",
+      "logo_casa": "logos/pianese.png",
+      "logo_ospite": "logos/sassari-torres.png"
+    },
+    {
       "id": "5720508",
       "data": "2027-01-30",
       "ora": "17:30",
@@ -4753,6 +4769,38 @@
       "url": "https://www.livesoccertv.com/it/match/latina-vs-nuova-monterosi/1nhkd2#5720889",
       "logo_casa": "logos/nuova-monterosi.png",
       "logo_ospite": "logos/latina.png"
+    },
+    {
+      "id": "5720887",
+      "data": "2027-01-30",
+      "ora": "17:30",
+      "casa": "Forlì",
+      "ospite": "Pineto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/forli-vs-pineto/1s6t9m#5720887",
+      "logo_casa": "logos/forli.png",
+      "logo_ospite": "logos/pineto.jpg"
+    },
+    {
+      "id": "5720894",
+      "data": "2027-01-30",
+      "ora": "17:30",
+      "casa": "Vado",
+      "ospite": "Livorno",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-vado/jzy8s#5720894",
+      "logo_casa": "logos/vado.png",
+      "logo_ospite": "logos/as-livorno-calcio.png"
     },
     {
       "id": "5720514",
@@ -4915,22 +4963,6 @@
       "logo_ospite": "logos/pescara.png"
     },
     {
-      "id": "5720890",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Pianese",
-      "ospite": "Sassari Torres",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/pianese-vs-sassari-torres/1dlcz1#5720890",
-      "logo_casa": "logos/pianese.png",
-      "logo_ospite": "logos/sassari-torres.png"
-    },
-    {
       "id": "5720885",
       "data": "2027-01-31",
       "ora": "15:00",
@@ -4947,22 +4979,6 @@
       "logo_ospite": "logos/sambenedettese.png"
     },
     {
-      "id": "5720887",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Forlì",
-      "ospite": "Pineto",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/forli-vs-pineto/1s6t9m#5720887",
-      "logo_casa": "logos/forli.png",
-      "logo_ospite": "logos/pineto.jpg"
-    },
-    {
       "id": "5720886",
       "data": "2027-01-31",
       "ora": "15:00",
@@ -4977,22 +4993,6 @@
       "url": "https://www.livesoccertv.com/it/match/grosseto-vs-campobasso/8v13t#5720886",
       "logo_casa": "logos/campobasso.png",
       "logo_ospite": "logos/us-grosseto.png"
-    },
-    {
-      "id": "5720894",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Vado",
-      "ospite": "Livorno",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/livorno-vs-vado/jzy8s#5720894",
-      "logo_casa": "logos/vado.png",
-      "logo_ospite": "logos/as-livorno-calcio.png"
     },
     {
       "id": "5721270",
