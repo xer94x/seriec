@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T05:01:55+00:00",
+  "aggiornato": "2027-01-01T01:01:50+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2839,8 +2839,10 @@
       "gol_casa": null,
       "gol_ospite": null,
       "canali": [
+        "RAI Sport 1",
         "Sky Sport 254",
         "SKY Go Italia",
+        "RaiPlay",
         "NOW TV"
       ],
       "url": "https://www.livesoccertv.com/it/match/savoia-vs-picerno/2j61cz#5721232",
