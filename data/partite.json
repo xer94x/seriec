@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T01:01:50+00:00",
+  "aggiornato": "2027-01-01T04:01:47+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -4691,6 +4691,70 @@
       "logo_ospite": "logos/virtus-casarano.png"
     },
     {
+      "id": "5720513",
+      "data": "2027-01-30",
+      "ora": "14:30",
+      "casa": "Trento",
+      "ospite": "Giana Erminio",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/giana-erminio-vs-trento/2pn822#5720513",
+      "logo_casa": "logos/trento.png",
+      "logo_ospite": "logos/giana-erminio.png"
+    },
+    {
+      "id": "5720507",
+      "data": "2027-01-30",
+      "ora": "14:30",
+      "casa": "Dolomiti Bellunesi",
+      "ospite": "Renate",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/renate-vs-dolomiti-bellunesi/3zl5pe#5720507",
+      "logo_casa": "logos/dolomiti-bellunesi.png",
+      "logo_ospite": "logos/renate.png"
+    },
+    {
+      "id": "5720508",
+      "data": "2027-01-30",
+      "ora": "17:30",
+      "casa": "Folgore Caratese",
+      "ospite": "Pergolettese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-pergolettese/iflcb#5720508",
+      "logo_casa": "logos/caratese.png",
+      "logo_ospite": "logos/pizzighettone.png"
+    },
+    {
+      "id": "5720889",
+      "data": "2027-01-30",
+      "ora": "17:30",
+      "casa": "Nuova Monterosi",
+      "ospite": "Latina",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/latina-vs-nuova-monterosi/1nhkd2#5720889",
+      "logo_casa": "logos/nuova-monterosi.png",
+      "logo_ospite": "logos/latina.png"
+    },
+    {
       "id": "5720514",
       "data": "2027-01-31",
       "ora": "15:00",
@@ -4721,22 +4785,6 @@
       "url": "https://www.livesoccertv.com/it/match/cittadella-vs-juventus-ii/1hsrnq#5720509",
       "logo_casa": "logos/juventus-ii.png",
       "logo_ospite": "logos/as-cittadella.png"
-    },
-    {
-      "id": "5720513",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Trento",
-      "ospite": "Giana Erminio",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/giana-erminio-vs-trento/2pn822#5720513",
-      "logo_casa": "logos/trento.png",
-      "logo_ospite": "logos/giana-erminio.png"
     },
     {
       "id": "5720512",
@@ -4803,38 +4851,6 @@
       "logo_ospite": "logos/pro-vercelli.png"
     },
     {
-      "id": "5720507",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Dolomiti Bellunesi",
-      "ospite": "Renate",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/renate-vs-dolomiti-bellunesi/3zl5pe#5720507",
-      "logo_casa": "logos/dolomiti-bellunesi.png",
-      "logo_ospite": "logos/renate.png"
-    },
-    {
-      "id": "5720508",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Folgore Caratese",
-      "ospite": "Pergolettese",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/folgore-caratese-vs-pergolettese/iflcb#5720508",
-      "logo_casa": "logos/caratese.png",
-      "logo_ospite": "logos/pizzighettone.png"
-    },
-    {
       "id": "5720511",
       "data": "2027-01-31",
       "ora": "15:00",
@@ -4897,22 +4913,6 @@
       "url": "https://www.livesoccertv.com/it/match/pescara-vs-gubbio/6rql7#5720888",
       "logo_casa": "logos/gubbio.png",
       "logo_ospite": "logos/pescara.png"
-    },
-    {
-      "id": "5720889",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Nuova Monterosi",
-      "ospite": "Latina",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/latina-vs-nuova-monterosi/1nhkd2#5720889",
-      "logo_casa": "logos/nuova-monterosi.png",
-      "logo_ospite": "logos/latina.png"
     },
     {
       "id": "5720890",
