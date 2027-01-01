@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T05:01:44+00:00",
+  "aggiornato": "2027-01-01T06:02:05+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -4739,6 +4739,22 @@
       "logo_ospite": "logos/sassari-torres.png"
     },
     {
+      "id": "5721269",
+      "data": "2027-01-30",
+      "ora": "14:30",
+      "casa": "Inter II",
+      "ospite": "Crotone",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/crotone-vs-inter-ii/83korf#5721269",
+      "logo_casa": "logos/internazionale-ii.png",
+      "logo_ospite": "logos/fc-crotone.png"
+    },
+    {
       "id": "5720508",
       "data": "2027-01-30",
       "ora": "17:30",
@@ -4801,6 +4817,22 @@
       "url": "https://www.livesoccertv.com/it/match/livorno-vs-vado/jzy8s#5720894",
       "logo_casa": "logos/vado.png",
       "logo_ospite": "logos/as-livorno-calcio.png"
+    },
+    {
+      "id": "5721267",
+      "data": "2027-01-30",
+      "ora": "17:30",
+      "casa": "Catania",
+      "ospite": "Picerno",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/catania-vs-picerno/15982b#5721267",
+      "logo_casa": "logos/catania.png",
+      "logo_ospite": "logos/picerno.jpg"
     },
     {
       "id": "5720514",
@@ -5027,22 +5059,6 @@
       "logo_ospite": "logos/as-bari.png"
     },
     {
-      "id": "5721267",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Catania",
-      "ospite": "Picerno",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/catania-vs-picerno/15982b#5721267",
-      "logo_casa": "logos/catania.png",
-      "logo_ospite": "logos/picerno.jpg"
-    },
-    {
       "id": "5721265",
       "data": "2027-01-31",
       "ora": "15:00",
@@ -5057,22 +5073,6 @@
       "url": "https://www.livesoccertv.com/it/match/casertana-vs-team-altamura/23rtdd#5721265",
       "logo_casa": "logos/team-altamura.jpg",
       "logo_ospite": "logos/casertana.png"
-    },
-    {
-      "id": "5721269",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Inter II",
-      "ospite": "Crotone",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/crotone-vs-inter-ii/83korf#5721269",
-      "logo_casa": "logos/internazionale-ii.png",
-      "logo_ospite": "logos/fc-crotone.png"
     },
     {
       "id": "5721274",
