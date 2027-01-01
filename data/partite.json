@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T06:02:05+00:00",
+  "aggiornato": "2027-01-01T07:01:41+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -4755,6 +4755,22 @@
       "logo_ospite": "logos/fc-crotone.png"
     },
     {
+      "id": "5721274",
+      "data": "2027-01-30",
+      "ora": "14:30",
+      "casa": "Sorrento",
+      "ospite": "Cavese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sorrento-vs-cavese/w7dt1#5721274",
+      "logo_casa": "logos/sorrento.png",
+      "logo_ospite": "logos/pro-cavese.png"
+    },
+    {
       "id": "5720508",
       "data": "2027-01-30",
       "ora": "17:30",
@@ -4833,6 +4849,22 @@
       "url": "https://www.livesoccertv.com/it/match/catania-vs-picerno/15982b#5721267",
       "logo_casa": "logos/catania.png",
       "logo_ospite": "logos/picerno.jpg"
+    },
+    {
+      "id": "5721268",
+      "data": "2027-01-30",
+      "ora": "17:30",
+      "casa": "Cosenza",
+      "ospite": "Giugliano",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cosenza-vs-giugliano/23zopd#5721268",
+      "logo_casa": "logos/cosenza.png",
+      "logo_ospite": "logos/giugliano.png"
     },
     {
       "id": "5720514",
@@ -5075,22 +5107,6 @@
       "logo_ospite": "logos/casertana.png"
     },
     {
-      "id": "5721274",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Sorrento",
-      "ospite": "Cavese",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/sorrento-vs-cavese/w7dt1#5721274",
-      "logo_casa": "logos/sorrento.png",
-      "logo_ospite": "logos/pro-cavese.png"
-    },
-    {
       "id": "5721272",
       "data": "2027-01-31",
       "ora": "15:00",
@@ -5121,22 +5137,6 @@
       "url": "https://www.livesoccertv.com/it/match/foggia-vs-savoia/w89ws#5721273",
       "logo_casa": "logos/savoia.png",
       "logo_ospite": "logos/foggia.png"
-    },
-    {
-      "id": "5721268",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Cosenza",
-      "ospite": "Giugliano",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/cosenza-vs-giugliano/23zopd#5721268",
-      "logo_casa": "logos/cosenza.png",
-      "logo_ospite": "logos/giugliano.png"
     }
   ]
 }
