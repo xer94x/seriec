@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T16:01:50+00:00",
+  "aggiornato": "2027-01-02T17:01:43+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2784,8 +2784,8 @@
       "ora": "17:30",
       "casa": "Pineto",
       "ospite": "Latina",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 1,
+      "gol_ospite": 0,
       "canali": [
         "Sky Sport 255",
         "SKY Go Italia",
@@ -2801,8 +2801,8 @@
       "ora": "17:30",
       "casa": "Monopoli",
       "ospite": "Team Altamura",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 0,
+      "gol_ospite": 0,
       "canali": [
         "Sky Sport 252",
         "SKY Go Italia",
@@ -2819,8 +2819,8 @@
       "ora": "17:30",
       "casa": "Cosenza",
       "ospite": "Audace Cerignola",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 1,
+      "gol_ospite": 0,
       "canali": [
         "Sky Sport 253",
         "SKY Go Italia",
@@ -2836,8 +2836,8 @@
       "ora": "17:30",
       "casa": "Savoia",
       "ospite": "Picerno",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 1,
+      "gol_ospite": 0,
       "canali": [
         "RAI Sport 1",
         "Sky Sport 254",
@@ -5187,6 +5187,22 @@
       "logo_ospite": "logos/novara.png"
     },
     {
+      "id": "5721278",
+      "data": "2027-02-06",
+      "ora": "20:30",
+      "casa": "Casertana",
+      "ospite": "Audace Cerignola",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-audace-cerignola/23qg4v#5721278",
+      "logo_casa": "logos/casertana.png",
+      "logo_ospite": "logos/audace-cerignola.jpg"
+    },
+    {
       "id": "5720904",
       "data": "2027-02-07",
       "ora": "12:30",
@@ -5233,6 +5249,38 @@
       "url": "https://www.livesoccertv.com/it/match/pianese-vs-sambenedettese/j5tjj#5720902",
       "logo_casa": "logos/sambenedettese.png",
       "logo_ospite": "logos/pianese.png"
+    },
+    {
+      "id": "5721280",
+      "data": "2027-02-07",
+      "ora": "14:30",
+      "casa": "Crotone",
+      "ospite": "Monopoli",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/crotone-vs-monopoli/nywpi#5721280",
+      "logo_casa": "logos/fc-crotone.png",
+      "logo_ospite": "logos/monospolis.png"
+    },
+    {
+      "id": "5721283",
+      "data": "2027-02-07",
+      "ora": "14:30",
+      "casa": "Picerno",
+      "ospite": "Team Altamura",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/picerno-vs-team-altamura/45e7cp#5721283",
+      "logo_casa": "logos/picerno.jpg",
+      "logo_ospite": "logos/team-altamura.jpg"
     },
     {
       "id": "5720896",
