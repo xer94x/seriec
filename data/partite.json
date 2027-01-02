@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T07:01:38+00:00",
+  "aggiornato": "2027-01-02T08:01:38+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -5029,7 +5029,7 @@
     {
       "id": "5721272",
       "data": "2027-01-31",
-      "ora": "15:00",
+      "ora": "17:30",
       "casa": "Salernitana",
       "ospite": "Barletta",
       "gol_casa": null,
@@ -5045,7 +5045,7 @@
     {
       "id": "5721273",
       "data": "2027-01-31",
-      "ora": "15:00",
+      "ora": "17:30",
       "casa": "Savoia",
       "ospite": "Foggia",
       "gol_casa": null,
