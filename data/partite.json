@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T06:01:43+00:00",
+  "aggiornato": "2027-01-02T07:01:38+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -5011,25 +5011,9 @@
       "logo_ospite": "logos/ostia-mare-lidocalcio.jpg"
     },
     {
-      "id": "5721270",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Monopoli",
-      "ospite": "Scafatese",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/monopoli-vs-scafatese/9bfxvr#5721270",
-      "logo_casa": "logos/monospolis.png",
-      "logo_ospite": "logos/scafatese.png"
-    },
-    {
       "id": "5721271",
       "data": "2027-01-31",
-      "ora": "15:00",
+      "ora": "14:30",
       "casa": "Potenza Calcio",
       "ospite": "Bari 1908",
       "gol_casa": null,
@@ -5041,22 +5025,6 @@
       "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-potenza-calcio/14y54r#5721271",
       "logo_casa": "logos/rossoblu-potenza.jpg",
       "logo_ospite": "logos/as-bari.png"
-    },
-    {
-      "id": "5721265",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Team Altamura",
-      "ospite": "Casertana",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/casertana-vs-team-altamura/23rtdd#5721265",
-      "logo_casa": "logos/team-altamura.jpg",
-      "logo_ospite": "logos/casertana.png"
     },
     {
       "id": "5721272",
@@ -5089,6 +5057,38 @@
       "url": "https://www.livesoccertv.com/it/match/foggia-vs-savoia/w89ws#5721273",
       "logo_casa": "logos/savoia.png",
       "logo_ospite": "logos/foggia.png"
+    },
+    {
+      "id": "5721270",
+      "data": "2027-01-31",
+      "ora": "17:30",
+      "casa": "Monopoli",
+      "ospite": "Scafatese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/monopoli-vs-scafatese/9bfxvr#5721270",
+      "logo_casa": "logos/monospolis.png",
+      "logo_ospite": "logos/scafatese.png"
+    },
+    {
+      "id": "5721265",
+      "data": "2027-01-31",
+      "ora": "17:30",
+      "casa": "Team Altamura",
+      "ospite": "Casertana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casertana-vs-team-altamura/23rtdd#5721265",
+      "logo_casa": "logos/team-altamura.jpg",
+      "logo_ospite": "logos/casertana.png"
     },
     {
       "id": "5720511",
