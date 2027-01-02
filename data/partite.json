@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T15:01:45+00:00",
+  "aggiornato": "2027-01-02T16:01:50+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2682,8 +2682,8 @@
       "ora": "14:30",
       "casa": "Forlì",
       "ospite": "Sambenedettese",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 0,
+      "gol_ospite": 0,
       "canali": [
         "Sky Sport 255",
         "SKY Go Italia",
@@ -2716,7 +2716,7 @@
       "ora": "14:30",
       "casa": "Pianese",
       "ospite": "Campobasso",
-      "gol_casa": 2,
+      "gol_casa": 3,
       "gol_ospite": 0,
       "canali": [
         "Sky Sport 256",
@@ -2733,7 +2733,7 @@
       "ora": "14:30",
       "casa": "Sassari Torres",
       "ospite": "Livorno",
-      "gol_casa": 1,
+      "gol_casa": 2,
       "gol_ospite": 0,
       "canali": [
         "Sky Sport 254",
@@ -2767,7 +2767,7 @@
       "ora": "14:30",
       "casa": "Spezia",
       "ospite": "Grosseto",
-      "gol_casa": 4,
+      "gol_casa": 5,
       "gol_ospite": 0,
       "canali": [
         "Sky Sport 251",
@@ -4662,6 +4662,19 @@
       "logo_ospite": "logos/trento.png"
     },
     {
+      "id": "5851543",
+      "data": "2027-01-26",
+      "ora": "18:00",
+      "casa": "Team Altamura",
+      "ospite": "Campobasso",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [],
+      "url": "https://www.livesoccertv.com/it/match/campobasso-vs-team-altamura/1y6idp#5851543",
+      "logo_casa": "logos/team-altamura.jpg",
+      "logo_ospite": "logos/campobasso.png"
+    },
+    {
       "id": "5720892",
       "data": "2027-01-29",
       "ora": "20:30",
@@ -5188,6 +5201,70 @@
       "url": "https://www.livesoccertv.com/it/match/spezia-vs-vis-pesaro/git8b#5720904",
       "logo_casa": "logos/vis-pesaro.png",
       "logo_ospite": "logos/spezia.png"
+    },
+    {
+      "id": "5720903",
+      "data": "2027-02-07",
+      "ora": "12:30",
+      "casa": "Sassari Torres",
+      "ospite": "Forlì",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/forli-vs-sassari-torres/1deg8v#5720903",
+      "logo_casa": "logos/sassari-torres.png",
+      "logo_ospite": "logos/forli.png"
+    },
+    {
+      "id": "5720902",
+      "data": "2027-02-07",
+      "ora": "14:30",
+      "casa": "Sambenedettese",
+      "ospite": "Pianese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/pianese-vs-sambenedettese/j5tjj#5720902",
+      "logo_casa": "logos/sambenedettese.png",
+      "logo_ospite": "logos/pianese.png"
+    },
+    {
+      "id": "5720896",
+      "data": "2027-02-07",
+      "ora": "17:30",
+      "casa": "Livorno",
+      "ospite": "Nuova Monterosi",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/livorno-vs-nuova-monterosi/16n3aq#5720896",
+      "logo_casa": "logos/as-livorno-calcio.png",
+      "logo_ospite": "logos/nuova-monterosi.png"
+    },
+    {
+      "id": "5720898",
+      "data": "2027-02-07",
+      "ora": "18:15",
+      "casa": "Perugia",
+      "ospite": "Grosseto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-perugia/8ug2b#5720898",
+      "logo_casa": "logos/perugia.png",
+      "logo_ospite": "logos/us-grosseto.png"
     }
   ]
 }
