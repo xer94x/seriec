@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T08:01:38+00:00",
+  "aggiornato": "2027-01-02T14:02:01+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2699,8 +2699,8 @@
       "ora": "14:30",
       "casa": "Novara",
       "ospite": "Juventus II",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 0,
+      "gol_ospite": 1,
       "canali": [
         "Sky Sport 253",
         "SKY Go Italia",
@@ -2716,8 +2716,8 @@
       "ora": "14:30",
       "casa": "Pianese",
       "ospite": "Campobasso",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 0,
+      "gol_ospite": 0,
       "canali": [
         "Sky Sport 256",
         "SKY Go Italia",
@@ -2733,8 +2733,8 @@
       "ora": "14:30",
       "casa": "Sassari Torres",
       "ospite": "Livorno",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 0,
+      "gol_ospite": 0,
       "canali": [
         "Sky Sport 254",
         "SKY Go Italia",
@@ -2750,8 +2750,8 @@
       "ora": "14:30",
       "casa": "Sorrento",
       "ospite": "Salernitana",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 0,
+      "gol_ospite": 0,
       "canali": [
         "Sky Sport 252",
         "SKY Go Italia",
@@ -2767,8 +2767,8 @@
       "ora": "14:30",
       "casa": "Spezia",
       "ospite": "Grosseto",
-      "gol_casa": null,
-      "gol_ospite": null,
+      "gol_casa": 2,
+      "gol_ospite": 0,
       "canali": [
         "Sky Sport 251",
         "SKY Go Italia",
@@ -3036,6 +3036,7 @@
       "gol_ospite": null,
       "canali": [
         "Sky Sport 254",
+        "Sky Sport 255",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -3070,6 +3071,7 @@
       "gol_ospite": null,
       "canali": [
         "Sky Sport 256",
+        "Sky Sport 257",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -5137,6 +5139,22 @@
       "url": "https://www.livesoccertv.com/it/match/cittadella-vs-juventus-ii/1hsrnq#5720509",
       "logo_casa": "logos/juventus-ii.png",
       "logo_ospite": "logos/as-cittadella.png"
+    },
+    {
+      "id": "5720515",
+      "data": "2027-02-06",
+      "ora": "14:30",
+      "casa": "AlbinoLeffe",
+      "ospite": "Juventus II",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/albinoleffe-vs-juventus-ii/1hwsy3#5720515",
+      "logo_casa": "logos/uc-albinoleffe.png",
+      "logo_ospite": "logos/juventus-ii.png"
     }
   ]
 }
