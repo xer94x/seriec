@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T05:01:40+00:00",
+  "aggiornato": "2027-01-02T06:01:43+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -4899,6 +4899,38 @@
       "logo_ospite": "logos/pescara.png"
     },
     {
+      "id": "5720885",
+      "data": "2027-01-31",
+      "ora": "12:30",
+      "casa": "Atalanta II",
+      "ospite": "Sambenedettese",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/sambenedettese-vs-atalanta-ii/4shl61#5720885",
+      "logo_casa": "logos/atalanta-ii.png",
+      "logo_ospite": "logos/sambenedettese.png"
+    },
+    {
+      "id": "5720886",
+      "data": "2027-01-31",
+      "ora": "12:30",
+      "casa": "Campobasso",
+      "ospite": "Grosseto",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-campobasso/8v13t#5720886",
+      "logo_casa": "logos/campobasso.png",
+      "logo_ospite": "logos/us-grosseto.png"
+    },
+    {
       "id": "5720514",
       "data": "2027-01-31",
       "ora": "14:30",
@@ -4977,38 +5009,6 @@
       "url": "https://www.livesoccertv.com/it/match/ravenna-vs-ostia-mare-lidocalcio/zoixj#5720891",
       "logo_casa": "logos/ravenna.png",
       "logo_ospite": "logos/ostia-mare-lidocalcio.jpg"
-    },
-    {
-      "id": "5720885",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Atalanta II",
-      "ospite": "Sambenedettese",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/sambenedettese-vs-atalanta-ii/4shl61#5720885",
-      "logo_casa": "logos/atalanta-ii.png",
-      "logo_ospite": "logos/sambenedettese.png"
-    },
-    {
-      "id": "5720886",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Campobasso",
-      "ospite": "Grosseto",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/grosseto-vs-campobasso/8v13t#5720886",
-      "logo_casa": "logos/campobasso.png",
-      "logo_ospite": "logos/us-grosseto.png"
     },
     {
       "id": "5721270",
