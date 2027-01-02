@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T18:01:38+00:00",
+  "aggiornato": "2027-01-02T19:01:43+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2801,7 +2801,7 @@
       "ora": "17:30",
       "casa": "Monopoli",
       "ospite": "Team Altamura",
-      "gol_casa": 1,
+      "gol_casa": 2,
       "gol_ospite": 0,
       "canali": [
         "Sky Sport 252",
@@ -2819,8 +2819,8 @@
       "ora": "17:30",
       "casa": "Cosenza",
       "ospite": "Audace Cerignola",
-      "gol_casa": 1,
-      "gol_ospite": 1,
+      "gol_casa": 2,
+      "gol_ospite": 2,
       "canali": [
         "Sky Sport 253",
         "SKY Go Italia",
@@ -2836,8 +2836,8 @@
       "ora": "17:30",
       "casa": "Savoia",
       "ospite": "Picerno",
-      "gol_casa": 3,
-      "gol_ospite": 1,
+      "gol_casa": 4,
+      "gol_ospite": 2,
       "canali": [
         "RAI Sport 1",
         "Sky Sport 254",
