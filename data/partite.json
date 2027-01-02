@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T08:01:40+00:00",
+  "aggiornato": "2027-01-02T04:02:05+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -4885,7 +4885,7 @@
     {
       "id": "5720514",
       "data": "2027-01-31",
-      "ora": "15:00",
+      "ora": "14:30",
       "casa": "Treviso",
       "ospite": "Union Brescia",
       "gol_casa": null,
@@ -4899,25 +4899,9 @@
       "logo_ospite": "logos/union-brescia.png"
     },
     {
-      "id": "5720509",
-      "data": "2027-01-31",
-      "ora": "15:00",
-      "casa": "Juventus II",
-      "ospite": "Cittadella",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-juventus-ii/1hsrnq#5720509",
-      "logo_casa": "logos/juventus-ii.png",
-      "logo_ospite": "logos/as-cittadella.png"
-    },
-    {
       "id": "5720512",
       "data": "2027-01-31",
-      "ora": "15:00",
+      "ora": "14:30",
       "casa": "Ospitaletto",
       "ospite": "Athletic Carpi",
       "gol_casa": null,
@@ -4933,7 +4917,7 @@
     {
       "id": "5720510",
       "data": "2027-01-31",
-      "ora": "15:00",
+      "ora": "14:30",
       "casa": "Lecco",
       "ospite": "Desenzano Calvina",
       "gol_casa": null,
@@ -4949,7 +4933,7 @@
     {
       "id": "5720506",
       "data": "2027-01-31",
-      "ora": "15:00",
+      "ora": "14:30",
       "casa": "Union ArzignanoChiampo",
       "ospite": "AlbinoLeffe",
       "gol_casa": null,
@@ -5137,6 +5121,22 @@
       "url": "https://www.livesoccertv.com/it/match/foggia-vs-savoia/w89ws#5721273",
       "logo_casa": "logos/savoia.png",
       "logo_ospite": "logos/foggia.png"
+    },
+    {
+      "id": "5720509",
+      "data": "2027-02-01",
+      "ora": "20:45",
+      "casa": "Juventus II",
+      "ospite": "Cittadella",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cittadella-vs-juventus-ii/1hsrnq#5720509",
+      "logo_casa": "logos/juventus-ii.png",
+      "logo_ospite": "logos/as-cittadella.png"
     }
   ]
 }
