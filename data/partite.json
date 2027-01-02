@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T17:01:43+00:00",
+  "aggiornato": "2027-01-02T18:01:38+00:00",
   "dati": [
     {
       "id": "5720423",
@@ -2784,7 +2784,7 @@
       "ora": "17:30",
       "casa": "Pineto",
       "ospite": "Latina",
-      "gol_casa": 1,
+      "gol_casa": 2,
       "gol_ospite": 0,
       "canali": [
         "Sky Sport 255",
@@ -2801,7 +2801,7 @@
       "ora": "17:30",
       "casa": "Monopoli",
       "ospite": "Team Altamura",
-      "gol_casa": 0,
+      "gol_casa": 1,
       "gol_ospite": 0,
       "canali": [
         "Sky Sport 252",
@@ -2820,7 +2820,7 @@
       "casa": "Cosenza",
       "ospite": "Audace Cerignola",
       "gol_casa": 1,
-      "gol_ospite": 0,
+      "gol_ospite": 1,
       "canali": [
         "Sky Sport 253",
         "SKY Go Italia",
@@ -2836,8 +2836,8 @@
       "ora": "17:30",
       "casa": "Savoia",
       "ospite": "Picerno",
-      "gol_casa": 1,
-      "gol_ospite": 0,
+      "gol_casa": 3,
+      "gol_ospite": 1,
       "canali": [
         "RAI Sport 1",
         "Sky Sport 254",
@@ -5187,6 +5187,22 @@
       "logo_ospite": "logos/novara.png"
     },
     {
+      "id": "5721277",
+      "data": "2027-02-06",
+      "ora": "17:30",
+      "casa": "Casarano",
+      "ospite": "Savoia",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/casarano-vs-savoia/10dr7v#5721277",
+      "logo_casa": "logos/virtus-casarano.png",
+      "logo_ospite": "logos/savoia.png"
+    },
+    {
       "id": "5721278",
       "data": "2027-02-06",
       "ora": "20:30",
@@ -5283,6 +5299,22 @@
       "logo_ospite": "logos/team-altamura.jpg"
     },
     {
+      "id": "5721275",
+      "data": "2027-02-07",
+      "ora": "14:30",
+      "casa": "Bari 1908",
+      "ospite": "Sorrento",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/bari-1908-vs-sorrento/6h55b#5721275",
+      "logo_casa": "logos/as-bari.png",
+      "logo_ospite": "logos/sorrento.png"
+    },
+    {
       "id": "5720896",
       "data": "2027-02-07",
       "ora": "17:30",
@@ -5297,6 +5329,38 @@
       "url": "https://www.livesoccertv.com/it/match/livorno-vs-nuova-monterosi/16n3aq#5720896",
       "logo_casa": "logos/as-livorno-calcio.png",
       "logo_ospite": "logos/nuova-monterosi.png"
+    },
+    {
+      "id": "5721282",
+      "data": "2027-02-07",
+      "ora": "17:30",
+      "casa": "Giugliano",
+      "ospite": "Salernitana",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/salernitana-vs-giugliano/2q90dm#5721282",
+      "logo_casa": "logos/giugliano.png",
+      "logo_ospite": "logos/salernitana.png"
+    },
+    {
+      "id": "5721284",
+      "data": "2027-02-07",
+      "ora": "17:30",
+      "casa": "Scafatese",
+      "ospite": "Cosenza",
+      "gol_casa": null,
+      "gol_ospite": null,
+      "canali": [
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "url": "https://www.livesoccertv.com/it/match/cosenza-vs-scafatese/7rtp2y#5721284",
+      "logo_casa": "logos/scafatese.png",
+      "logo_ospite": "logos/cosenza.png"
     },
     {
       "id": "5720898",
